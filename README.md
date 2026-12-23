@@ -7,7 +7,7 @@ AeroForge Pro is a browser-based 3D car design studio. Start with an original si
 Both links require the studio login. Use the same address each time to see your saved Garage builds.
 
 ID : studio
-password : D8306CE9607A
+password : DM TO MY MAIL : VEDAVYAS058@GMAIL.COM
 
  THIS IS ABOUT MY PRIVATE KEY IN OPENAI TO PROTECT
 
