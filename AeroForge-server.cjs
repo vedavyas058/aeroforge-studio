@@ -320,19 +320,17 @@ const server = http.createServer(async (req, res) => {
     res.setHeader("Referrer-Policy", "no-referrer");
     if (req.url === "/healthz" && ["GET", "HEAD"].includes(req.method))
       return send(res, 200, { ok: true });
-    if (
-      env.AEROFORGE_PASSWORD &&
-      req.headers.authorization !==
-        "Basic " +
-          Buffer.from("studio:" + env.AEROFORGE_PASSWORD).toString("base64")
-    ) {
-      res.writeHead(401, {
-        "WWW-Authenticate": 'Basic realm="Private studio"',
-      });
-      return res.end();
-    }
     const pathname = new URL(req.url, "http://localhost").pathname;
-    if (pathname === "/api/status") return send(res, 200, status(req));
+    // Public studio and model downloads. Keep provider credentials private.
+    const privileged = loopback(req) || Boolean(
+      env.AEROFORGE_PASSWORD &&
+      req.headers.authorization ===
+        "Basic " + Buffer.from("studio:" + env.AEROFORGE_PASSWORD).toString("base64")
+    );
+    if (pathname === "/api/status")
+      return send(res, 200, privileged ? status(req) : {ai:false, cars:false, setup:false, blender:false});
+    if (pathname.startsWith("/api/") && pathname !== "/api/vehicle" && !privileged)
+      return send(res, 403, {error:"Use local design mode in the public studio."});
     if (pathname.startsWith("/api/")) {
       const binary = ["/api/import-blend", "/api/export-blend"].includes(
         pathname,
@@ -429,11 +427,6 @@ const server = http.createServer(async (req, res) => {
 });
 if (require.main === module) {
   let host = env.HOST || "127.0.0.1";
-  if (
-    !["localhost", "127.0.0.1", "::1"].includes(host) &&
-    !env.AEROFORGE_PASSWORD
-  )
-    throw Error("Set AEROFORGE_PASSWORD for a shared server.");
   const local = process.argv.includes("--open") && host === "127.0.0.1";
   server.on("error", (e) => {
     if (local && e.code === "EADDRINUSE") {
