@@ -1,4 +1,4 @@
-# AeroForge Pro 6 · Private deployment
+# AeroForge Pro · Private deployment
 
 The prepared repository is **AeroForge-Deploy**. The compressed studio embeds 14 cars and loads 350 additional model packs. Render serves the studio and API behind a password. Vercel forwards the application routes to Render. The repository contains no live credentials. The website remains unpublished until you connect the providers.
 
