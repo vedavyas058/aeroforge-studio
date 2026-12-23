@@ -9,6 +9,7 @@ Both links require the studio login. Use the same address each time to see your 
 ID : studio
 password : D8306CE9607A
 
+ THIS IS ABOUT MY PRIVATE KEY IN OPENAI TO PROTECT
 
 
 ## Try a first build
