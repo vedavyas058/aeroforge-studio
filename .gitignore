@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+*.blend*
+*.glb
+*.local
+tmp/
+node_modules/
+.vercel/
+Thumbs.db
+.DS_Store

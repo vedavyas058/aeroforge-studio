@@ -1,0 +1,5 @@
+*.gz binary
+*.ts text eol=lf
+*.yaml text eol=lf
+*.cjs text eol=lf
+*.py text eol=lf

@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://render.com/schema/render.yaml.json
+services:
+  - type: web
+    name: aeroforge-studio
+    runtime: node
+    plan: free
+    autoDeployTrigger: "off"
+    buildCommand: node --check AeroForge-server.cjs && node --check blender.cjs
+    startCommand: node AeroForge-server.cjs
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: AEROFORGE_PASSWORD
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-5-mini
+      - key: AEROFORGE_HOSTED
+        value: "1"

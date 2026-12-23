@@ -1,0 +1,20 @@
+name: Check studio
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check AeroForge-server.cjs && node --check blender.cjs
+      - run: gzip -t AeroForge-Pro.html.gz AeroForge-Models/*.js.gz
+      - run: test "$(find AeroForge-Models -name '*.js.gz' | wc -l)" -eq 350
+

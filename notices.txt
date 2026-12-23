@@ -1,0 +1,1880 @@
+Vehicle names from VehiclesDB 2026.12.2 · https://vehiclesdb.com · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Passenger car records selected, deduplicated, grouped into concept classes and supplemented with local entries and names from Cars Base (https://github.com/blanzh/carsBase).
+
+BMW M4 Competition M Package by 𝙎𝙍𝙏 𝙋𝙚𝙧𝙛𝙤𝙢𝙖𝙣𝙘𝙚™ (https://sketchfab.com/TheRealSRT). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/3d-models/bmw-m4-competition-m-package-5c0a2dafb1ad408d9fc9eeef9aee531b
+Web derivative via https://github.com/lukaizj/car-mod-saas/tree/main/public/models (hidden interior and engine geometry removed, WebP textures reduced, Meshopt). AeroForge rescales and relights the scene, repaints body and rims and adds optional parts. Model-specific meshes are community artwork and are not manufacturer CAD.
+Studio Small 08 HDRI by Sergej Majboroda via Poly Haven, CC0 https://polyhaven.com/a/studio_small_08
+Meshoptimizer © Arseny Kapoulkine, MIT. Bundled via Three.js. https://github.com/zeux/meshoptimizer
+
+Lancia 037 Stradale 1978 by vecarz (https://sketchfab.com/heynic)
+https://sketchfab.com/3d-models/lancia-037-stradale-1978-36f1c5964de14e0088d828e88a3749b9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+Ford GT40 Mark II | www.vecarz.com by vecarz (https://sketchfab.com/heynic)
+https://sketchfab.com/3d-models/ford-gt40-mark-ii-wwwvecarzcom-16e6376958604b3d83b541ee67f4b4c9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+BMW X6M Competition Assetto | www.vecarz.com by vecarz (https://sketchfab.com/heynic)
+https://sketchfab.com/3d-models/bmw-x6m-competition-assetto-wwwvecarzcom-3979a908081948e0971f5a5380b60a0f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+Bugatti Bolide 2024 | www.vecarz.com by vecarz (https://sketchfab.com/heynic)
+https://sketchfab.com/3d-models/bugatti-bolide-2024-wwwvecarzcom-8a0b3352bacd494d82927aad5ddd05b6
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+Dodge Challenger RT | www.vecarz.com by vecarz (https://sketchfab.com/heynic)
+https://sketchfab.com/3d-models/dodge-challenger-rt-wwwvecarzcom-73b11a33ba8c4a64a7c06ebb0fe7a93a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+Tesla Roadster 2020 | www.vecarz.com by vecarz (https://sketchfab.com/heynic)
+https://sketchfab.com/3d-models/tesla-roadster-2020-wwwvecarzcom-fac3d813620f4c4a95da1933c2592069
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+2020 BMW M8 Coupe by Outlaw Games™ (https://sketchfab.com/WarEntertainment)
+https://sketchfab.com/3d-models/2020-bmw-m8-coupe-f69bc7c528804552b2ff032d7c1e9fb4
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+2018 BMW M5 by Outlaw Games™ (https://sketchfab.com/Outlaw_Games)
+https://sketchfab.com/3d-models/2018-bmw-m5-30fa0c4408bc43be8c3a67c51fcc6184
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+Ferrari 599 GTO by Black Snow (https://sketchfab.com/BlackSnow02)
+https://sketchfab.com/3d-models/ferrari-599-gto-14b4f6d9f84d4e30be52a2158685d3ff
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+TOYOTA SUPRA MK4 (A80) by temich (https://sketchfab.com/temich_)
+https://sketchfab.com/3d-models/toyota-supra-mk4-a80-61d402d6de904374bfe5a98907c85b1d
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/) via https://github.com/Vivekkk-1/3D-Models. Meshopt, texture resizing, material and pose edits in the app.
+
+THAR 4X4 by MB_Mahesh (https://sketchfab.com/MB_Mahesh)
+https://sketchfab.com/3d-models/thar-4x4-66ee970b18014c98a1750064b65657b0
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/jilsnshah/shitalmotors-1. Studio lighting, materials and orientation adjusted.
+
+Mahindra - Thar Roxx by ansari_studios (https://sketchfab.com/ansari_studios)
+https://sketchfab.com/3d-models/mahindra-thar-roxx-f85210fe98774b7fab1199d8ee151ead
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/jilsnshah/shitalmotors-1. Studio lighting, materials and orientation adjusted.
+
+XUV 3XO by @ShreyanshChaurasia_13 (https://sketchfab.com/renuchaurasia13)
+https://sketchfab.com/3d-models/xuv-3xo-816995d6c3454462b62c8c44ea39ae65
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) via https://github.com/jilsnshah/shitalmotors-1. Studio lighting, materials and orientation adjusted.
+
+
+Additional community models via AllenAI Objaverse (https://huggingface.co/datasets/allenai/objaverse). Each artwork remains under its listed license. Edits include mesh compression, static pose, material conversions, adjusted orientation, thumbnail rendering and optional studio modifications. The metadata index is a selection, not a claim of manufacturer or trim accuracy. Noncommercial and share-alike terms apply where indicated.
+
+Porsche 911 GT3 RS · 2018 Porsche 911 GT3 RS Weissach™ by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/2018-porsche-911-gt3-rs-weissachtm-dbc39a3eb046493fbaedba80b06ba30d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Bugatti Chiron · Bugatti Chiron by Christopher_Gaming (https://sketchfab.com/Christopher_Gaming)
+https://sketchfab.com/3d-models/bugatti-chiron-c69ac6665dd84362b2a1b328d687d88d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Huracán · Lamborghini huracan by jkazulyblanco (https://sketchfab.com/jkazulyblanco)
+https://sketchfab.com/3d-models/lamborghini-huracan-dc5d8c922ada44cc87d4bd4f7d147929
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda City · Honda City RS by 3DHA (https://sketchfab.com/howtodrwcars)
+https://sketchfab.com/3d-models/honda-city-rs-1d5a7dc0b3674e779bf88afdd2f4fd46
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+McLaren 720S · Mclaren 720s by Andrew Deltoro (https://sketchfab.com/AndrewDeltoro)
+https://sketchfab.com/3d-models/mclaren-720s-ac20678eb5fc451a98de7ae6b42e66c7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 918 Spyder · Porsche 918 Spyder by srush651 (https://sketchfab.com/srush651)
+https://sketchfab.com/3d-models/porsche-918-spyder-a052ffe9832c4197b861c1a947618e46
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Tata Nano · Tata Nano by BumpkinCZ (https://sketchfab.com/BumpkinCZ)
+https://sketchfab.com/3d-models/tata-nano-b40695a12723449dbdc5976700c8f1b6
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Bronco · Ford Bronco by Casacade Models (https://sketchfab.com/CasacadeOperations)
+https://sketchfab.com/3d-models/ford-bronco-09ebc68dcb634807a9dace7404ce5e66
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Jeep Grand Cherokee · Jeep Grand Cherokee Trackhawk by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/jeep-grand-cherokee-trackhawk-f8024595e11c48119877c9c7cc554abc
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi R8 · Audi R8 by anar.hesenli1 (https://sketchfab.com/anar.hesenli1)
+https://sketchfab.com/3d-models/audi-r8-0b5f1acee22b465398891cd3e3929d6a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Huracán STO · Lamborghini Huracan STO 2020 by Raakesh.Madan (https://sketchfab.com/Raakesh.Madan)
+https://sketchfab.com/3d-models/lamborghini-huracan-sto-2020-1d10481ff96246d4b67242bddd394d43
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari Enzo · Ferrari Enzo by Carlos.Maciel (https://sketchfab.com/Carlos.Maciel)
+https://sketchfab.com/3d-models/ferrari-enzo-96c16ea6d7704ad397a8f02bf0250bff
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Suzuki Swift · Suzuki Swift by Casacade Models (https://sketchfab.com/CasacadeOperations)
+https://sketchfab.com/3d-models/suzuki-swift-218c3c0c6afd4d0eb343bd50d8868fd0
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Fortuner Legender · 2020 Toyota Fortuner Legender by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2020-toyota-fortuner-legender-3d9701bc2610466198f2cea996bd0fdc
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mazda RX-7 · Mazda RX-7 by wallon (https://sketchfab.com/realwallon)
+https://sketchfab.com/3d-models/mazda-rx-7-45cb02e634ed477a9a04bb19813443f2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota GR Supra · Toyota GR Supra by Rtag63 (https://sketchfab.com/Rtag63)
+https://sketchfab.com/3d-models/toyota-gr-supra-86f609515557438e93bd3c6145ef99ca
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Sesto Elemento · Lamborghini Sesto Elemento by Sangam Senapati (https://sketchfab.com/sangam04)
+https://sketchfab.com/3d-models/lamborghini-sesto-elemento-5853db4d87e2495cb5def27b94d51d0b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+McLaren 675LT · Mclaren_675lt by tdh082 (https://sketchfab.com/tdh082)
+https://sketchfab.com/3d-models/mclaren-675lt-f6e0921650fb4ebbb21554251479cf26
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Civic Type R · Honda Civic Type-R by shindedhirendra780 (https://sketchfab.com/shindedhirendra780)
+https://sketchfab.com/3d-models/honda-civic-type-r-770a5c9b025449f59769d8cd27d915bb
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Mustang GT · Ford Mustang GT 2019 by broawz.n.nove (https://sketchfab.com/broawz.n.nove)
+https://sketchfab.com/3d-models/ford-mustang-gt-2019-5b737fd21a5f432080ee32b12cf26a37
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Koenigsegg Agera RS · Koenigsegg Agera RS by RongstadJ (https://sketchfab.com/RongstadJ)
+https://sketchfab.com/3d-models/koenigsegg-agera-rs-a30e098257254fcfa1323f2841e26d13
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Rolls-Royce Ghost · Rolls Royce Ghost by kurojishi (https://sketchfab.com/kurojishi)
+https://sketchfab.com/3d-models/rolls-royce-ghost-1f614e803fc24946b83bdc2dd9926d62
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Koenigsegg Jesko · Koenigsegg Jesko Absolut Model by Endercraft17 (https://sketchfab.com/deco.arthurmrp)
+https://sketchfab.com/3d-models/koenigsegg-jesko-absolut-model-bba699ac8a1545fbacbc91c8dcbf5762
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Land Rover Defender · Land Rover Defender by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/land-rover-defender-07121d29537c4c70bccd4d02db6a6466
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Urus · Lamborghini Urus 2018 by Kai Xiang (https://sketchfab.com/kirikom9000)
+https://sketchfab.com/3d-models/lamborghini-urus-2018-32964087f5d24c3e90482724ddfc2fef
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Egoista · Lamborghini Egoista by Raakesh.Madan (https://sketchfab.com/Raakesh.Madan)
+https://sketchfab.com/3d-models/lamborghini-egoista-beeb1c700c324da1b0b5c46fa79999ea
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 458 Italia · Ferrari 458 Italia by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/ferrari-458-italia-deb693b9b5844738bf24168ad26dbbb0
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW M3 · BMW M3 Coupe (E30) 1986 by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/bmw-m3-coupe-e30-1986-8fa21fe97a6042a2a09e0b09fd546b91
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Mustang Shelby · Ford Mustang Shelby 2012 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/ford-mustang-shelby-2012-b60b3a520c024fd69416d56a71900626
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Aventador SVJ · Lamborghini Aventador SVJ SDC ( FREE ) by SDC PERFORMANCE™️ (https://sketchfab.com/3Duae)
+https://sketchfab.com/3d-models/lamborghini-aventador-svj-sdc-free-784e4656aca649cca55d6b18740a19b2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Tesla Model X · Tesla Model X by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/tesla-model-x-5c08f723bfc94a98b7d7918e3e4ff1dc
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda S2000 · Honda S2000 by LePoint_BAT (https://sketchfab.com/LePointBAT)
+https://sketchfab.com/3d-models/honda-s2000-d9c29f53d41c42548673fd54650d22ca
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari F40 · Ferrari F40 by vvvinayyy (https://sketchfab.com/vvvinayyy)
+https://sketchfab.com/3d-models/ferrari-f40-aca9ecb7b0884360844d6f39e8bae27e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford GT · Ford GT by nikhil123ghorpade (https://sketchfab.com/nikhil123ghorpade)
+https://sketchfab.com/3d-models/ford-gt-088be55d7d01465394350e989dd0e03c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi RS 7 · Audi RS7 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/audi-rs7-ef020f7591d540adab4c035fdd8e4fc2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Skyline R32 · Nissan Skyline R32 GT-R by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/nissan-skyline-r32-gt-r-8810e677eca543a6b840cf67dd064aa4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Skyline GT-R R34 · Nissan skyline GTR r34 by CREATIVE INTELLIGENCE (https://sketchfab.com/fast-07)
+https://sketchfab.com/3d-models/nissan-skyline-gtr-r34-f621f91e2e4847b697cf7df4e30a42e4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 911 Turbo S · Porsche 911 Turbo S 2020 by fewdd (https://sketchfab.com/zh.200.c)
+https://sketchfab.com/3d-models/porsche-911-turbo-s-2020-68d8ef218d7e42adbd4425dc43629705
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lotus Emira · LOTUS EMIRA by 3designer94 (https://sketchfab.com/3designer94)
+https://sketchfab.com/3d-models/lotus-emira-9c003a15cbe54db5b898bca4f9394681
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Gallardo · Lamborghini Gallardo 2010 by Artem P (https://sketchfab.com/temp0.crazy)
+https://sketchfab.com/3d-models/lamborghini-gallardo-2010-ff0eb2242d0e42eb8b7034b4db639e56
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Dodge Challenger Hellcat · 2015 Dodge Challenger Hellcat by the_86_guy (https://sketchfab.com/the_86_guy)
+https://sketchfab.com/3d-models/2015-dodge-challenger-hellcat-71844c018a8949598d3dbeeae6a09d54
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Aston Martin Vulcan · 2016 Aston Martin Vulcan by Nishantgurjar (https://sketchfab.com/Nishantgurjar)
+https://sketchfab.com/3d-models/2016-aston-martin-vulcan-c5f6b96a6c1c45e7b8d9de7b61fac547
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Corvette C8 · Chevrolet_Corvette_C8 by oswaldokatalayo (https://sketchfab.com/oswaldokatalayo)
+https://sketchfab.com/3d-models/chevrolet-corvette-c8-aad757dd79ca42bcbe0314bab466d658
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Nova · Chevrolet Nova SS - Death Proof by Mamba_Negra (https://sketchfab.com/Mamba_Negra)
+https://sketchfab.com/3d-models/chevrolet-nova-ss-death-proof-2785566bce224391ac2baa3678fbdc33
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lotus Exige · Lotus Exige 240 by MR.RIP (https://sketchfab.com/mr.rip)
+https://sketchfab.com/3d-models/lotus-exige-240-a770a08d0c17446cbec7721f3dd1ede7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Civic · Honda civic by Aldios (https://sketchfab.com/Aldios)
+https://sketchfab.com/3d-models/honda-civic-ff844e296f214e709c0d0691d031c68b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hyundai Venue · 2020 Hyundai Venue by Carz_s13 (https://sketchfab.com/carzgfx)
+https://sketchfab.com/3d-models/2020-hyundai-venue-90472979c9a24f31a432b58c06381085
+CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+
+Lamborghini Aventador · Areousgnin ( Lamborghini Aventador) by Areous Ahmad (https://sketchfab.com/abdulahmadtj4)
+https://sketchfab.com/3d-models/areousgnin-lamborghini-aventador-f51773dfc9af42f8809bc1fac0873c33
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Tesla Model 3 · Tesla Model 3 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/tesla-model-3-bcecd9bf5ffe43d7bac744332fc12d82
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Fortuner · Toyota Fortuner 2014 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/toyota-fortuner-2014-7a4c1cc884a84512a876ac14c1703cfa
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Bugatti Veyron · Bugatti Veyron by Joe Jobson (https://sketchfab.com/jjobson98)
+https://sketchfab.com/3d-models/bugatti-veyron-dcd46c60fcc9416e8750aed2e04f7071
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Cadillac Escalade · 2021 Cadillac Escalade by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2021-cadillac-escalade-8330bdf5cbaf4e25a9031990ca8621de
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Dodge Viper · Dodge Viper, 2010 by dmitry04 (https://sketchfab.com/dmitry04)
+https://sketchfab.com/3d-models/dodge-viper-2010-feb6d7152f23488a96e23ed34e29c3b9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mitsubishi Lancer Evolution · Mitsubishi Lancer Evolution IX by Benit Kibabu (https://sketchfab.com/benitkibabu)
+https://sketchfab.com/3d-models/mitsubishi-lancer-evolution-ix-ee88ad9414884bdabaf0658943ac339b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Acura MDX · 2021 Acura MDX by Carz_s13 (https://sketchfab.com/carzgfx)
+https://sketchfab.com/3d-models/2021-acura-mdx-3d5308e5db384d5cb69464f4f46c0ea6
+CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Alfa Romeo 8C · Alfa Romeo 8C Viotti by Carrozze DÄULARI (https://sketchfab.com/alhertenberger)
+https://sketchfab.com/3d-models/alfa-romeo-8c-viotti-bcaabc5aba0146d482552ac49c103407
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Aspark Owl · Aspark Owl by anthonyxzhuang (https://sketchfab.com/anthonyxzhuang)
+https://sketchfab.com/3d-models/aspark-owl-ea8745ea7bc54f298f4de2a0dfe0583a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Aston Martin Vantage · 2019 Aston Martin Vantage by Christopher_Gaming (https://sketchfab.com/Christopher_Gaming)
+https://sketchfab.com/3d-models/2019-aston-martin-vantage-bdb28b473392456da0ab421720fb39f2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi A8 · AUDI A8 (2014) by SHREEPAVAN (https://sketchfab.com/SHREEPAVAN)
+https://sketchfab.com/3d-models/audi-a8-2014-b76d700cd0f14d09855744cf934f33d4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW i8 · BMW I8 by salza (https://sketchfab.com/salza)
+https://sketchfab.com/3d-models/bmw-i8-c884666736f049c296044992107e12a7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW M4 · 2015 BMW M4 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2015-bmw-m4-18476c3a7697462f884d8dc8f124d7a0
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Cadillac ELR · Cadillac ELR by a0930582398 (https://sketchfab.com/a0930582398)
+https://sketchfab.com/3d-models/cadillac-elr-50f1553821b840ff96ab96f095301f2d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Colorado · 2010 Chevrolet Colorado by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2010-chevrolet-colorado-ca533feee43e40099ec0a5ff2da5f4a5
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Cruze · Chevrolet Cruze 2011 by ALEX .STD (https://sketchfab.com/alexnazario63)
+https://sketchfab.com/3d-models/chevrolet-cruze-2011-c532af3fb6c74b7bb4a85cec6cd48e33
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chrysler 300 · Chrysler 300 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/chrysler-300-34dc6085b786485db2c8940d4deac7bd
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Datsun 510 · Trans-am Datsun 510 Bluebird Wagon by Daniel Zhabotinsky (https://sketchfab.com/DanielZhabotinsky)
+https://sketchfab.com/3d-models/trans-am-datsun-510-bluebird-wagon-2e63fb0a8f7e4ea9b3cbf796e8373d49
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford F-150 Raptor · Ford F150 Raptor by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/ford-f150-raptor-c640e4e7c68545e09a9348494c2c13a1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Fusion · Ford Fusion Sport by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/ford-fusion-sport-d43cf0e2d0e449b685aee3cd40e95c5f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Model T · Ford Model T v2 Downloadable by Libau Media (https://sketchfab.com/robinmikart)
+https://sketchfab.com/3d-models/ford-model-t-v2-downloadable-028ff3c03a284216801eb05623c5b2a3
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Mustang · 1965 Ford Mustang by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/1965-ford-mustang-7e93cc22b96a4788897a513374ef4486
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Integra Type R · Honda Integra Type-R DB8 by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/honda-integra-type-r-db8-c592bf582a1b430daaef753418fab22f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hyundai Tucson · 2015 Hyundai Tucson by razor24 (https://sketchfab.com/razor24)
+https://sketchfab.com/3d-models/2015-hyundai-tucson-7674a3bd168a451daf73fc0a33d39589
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Isuzu Vehicross · Isuzu VehiCROSS by Dani Satellite (https://sketchfab.com/dani-satellite)
+https://sketchfab.com/3d-models/isuzu-vehicross-220deb885f4241bca16ce1c70c9d0c2e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Jaguar XKR · Jaguar XKR GT2 by SpoonSports (https://sketchfab.com/boombasslord)
+https://sketchfab.com/3d-models/jaguar-xkr-gt2-3386e6c4c8cf4c23984995299299edfa
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Koenigsegg One:1 · Koenigsegg One1 by 592818 (https://sketchfab.com/592818)
+https://sketchfab.com/3d-models/koenigsegg-one1-882076231aee470fb3417aa7605818d6
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lada 1500 · VAZ 2104 // LADA 1500 by tutov (https://sketchfab.com/tutoff)
+https://sketchfab.com/3d-models/vaz-2104-lada-1500-0bd8cb83013d4d0da36d2a985f9b1217
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Subaru WRX STi · Subaru WRX STI by LePoint_BAT (https://sketchfab.com/LePointBAT)
+https://sketchfab.com/3d-models/subaru-wrx-sti-0dde4adb4c7e4bd099b9cc7d996899df
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Acura Integra · 2001 Acura Integra GSR by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/2001-acura-integra-gsr-e33e35f643334b8fa5861c14fde1edc1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Acura TSX · (FREE) Acura TSX by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/free-acura-tsx-c27e5211c1f4455e9a5b0d73040bd029
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Alfa Romeo 4C · Alfa- Romeo 4C by Sxi.Sai (https://sketchfab.com/Sxi.Sai)
+https://sketchfab.com/3d-models/alfa-romeo-4c-850e1483f4d54d8abb81c7ec094de356
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi E-Tron · 2020 Audi E-Tron by lplp32 (https://sketchfab.com/lplp32)
+https://sketchfab.com/3d-models/2020-audi-e-tron-4602d4d118b24577881e21c63eaa5340
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi R8 LMP · Audi R8 LMP by andrew1234645 (https://sketchfab.com/andrew1234645)
+https://sketchfab.com/3d-models/audi-r8-lmp-25c36bc7be8741709b4a618f3e658aba
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi RS 6 Avant · Audi RS6 Avant by mexiflush (https://sketchfab.com/mexiflush)
+https://sketchfab.com/3d-models/audi-rs6-avant-5cd2957f114742729290f1f499d2f60d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Austin A-90 · Austin A90 Competition by Carrozze DÄULARI (https://sketchfab.com/alhertenberger)
+https://sketchfab.com/3d-models/austin-a90-competition-1a7e6b6c068849ceb75053cbd08fed61
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Austin A35 · Austin A35 Roadster by Carrozze DÄULARI (https://sketchfab.com/alhertenberger)
+https://sketchfab.com/3d-models/austin-a35-roadster-053d498eabc5497e828007f0c870f002
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW 3.0CS · BMW 3.0 CSL Hommage by orgknighthvrblx (https://sketchfab.com/orgknighthvrblx)
+https://sketchfab.com/3d-models/bmw-30-csl-hommage-e6e573fca0134be58ca5c44e4d27b7ff
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW X5 · BMW X5 by luxorg (https://sketchfab.com/luxorg)
+https://sketchfab.com/3d-models/bmw-x5-f504f8723c5a468ebf0f594295dd75af
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Buick Special · 1955 Buick Special Downloadable by Libau Media (https://sketchfab.com/robinmikart)
+https://sketchfab.com/3d-models/1955-buick-special-downloadable-1a6d42ef69294498937aab039ececb00
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Spark · Chevrolet Spark M300 by iMasterProX (https://sketchfab.com/imasterprox)
+https://sketchfab.com/3d-models/chevrolet-spark-m300-362a0b082b29442c844825406d644e2f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Suburban · Chevrolet Suburban by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/chevrolet-suburban-c726e49708ed471db86f56be4c916c6b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Tahoe · Chevrolet Tahoe 2007 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/chevrolet-tahoe-2007-a11d407e141b4a88b2a424060075e357
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Citroën 2 CV · Citroën 2 CV by helijah (https://sketchfab.com/helijah)
+https://sketchfab.com/3d-models/citroen-2-cv-tsUhcbfiXRKN6XODFXz8jMHOWI9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Daewoo Matiz · Daewoo Matiz M300 by iMasterProX (https://sketchfab.com/imasterprox)
+https://sketchfab.com/3d-models/daewoo-matiz-m300-2722c409add442a683a6f0b1f942b5f0
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Daewoo Tosca · GM Daewoo Tosca 08 by iMasterProX (https://sketchfab.com/imasterprox)
+https://sketchfab.com/3d-models/gm-daewoo-tosca-08-e1d2d08fe5b4441d884bedfefb3334d6
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Dodge Durango · Dodge Durango by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/dodge-durango-538223ce135841d2bb40403ea7a95cc3
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 288 GTO · Ferrari 288 GTO by Christopher_Gaming (https://sketchfab.com/Christopher_Gaming)
+https://sketchfab.com/3d-models/ferrari-288-gto-ddeaa54864504f20bbca51a1b7592365
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Excursion · Ford Excursion by blueman6543 (https://sketchfab.com/blueman6543)
+https://sketchfab.com/3d-models/ford-excursion-61d2800a3a9548db81f21eebc1f257fb
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Model A · Ford Model A by pála vedcom (https://sketchfab.com/MMMM12345)
+https://sketchfab.com/3d-models/ford-model-a-3e2651e186ee4b379fa6143a8818cef5
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Mustang GT 350 · Ford-mustang-gt-350r by lukas.ohmer (https://sketchfab.com/lukas.ohmer)
+https://sketchfab.com/3d-models/ford-mustang-gt-350r-f8473512ab734e35a518c5d373df1d05
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Ranger · Ford Ranger 2002 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/ford-ranger-2002-63515c5e20914d6496d1470ddc366a78
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+GAZ 69 · Gaz69 by Alexander Kamenev (https://sketchfab.com/AlexanderKamenev)
+https://sketchfab.com/3d-models/gaz69-4fa39a9306a44f76b58dfbda8da5f630
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+GMC Sierra · 1993 GMC Sierra by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/1993-gmc-sierra-ab944e1b70474fa5b54e1403bfde3a2a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda NSX · Honda NSX 1990 by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/honda-nsx-1990-1cc15628a00a4739a6b6c01128927c8d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hongqi H9 · hongqi h9 by Davidson (https://sketchfab.com/a0930582398)
+https://sketchfab.com/3d-models/hongqi-h9-bbcbdc697a614c25a5b02ce2a4b2c6ca
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hummer H1 · camioneta todo terreno militar hummer h1 by Durden.Ernesto (https://sketchfab.com/Durden.Ernesto)
+https://sketchfab.com/3d-models/camioneta-todo-terreno-militar-hummer-h1-ec5d27a5618e47fc8f2b0c48bd26a690
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hummer H2 · Hummer H2 by Víctor Hernández (https://sketchfab.com/victorhugohc)
+https://sketchfab.com/3d-models/hummer-h2-c7a88ece538a47f3b7885be7ce5e07a1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hummer H3 · Hummer H3 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/hummer-h3-278c15b01448495b8484b153962de919
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hyundai Kona · 2019 Hyundai Kona by RADMATTER12 (https://sketchfab.com/RADMATTER12)
+https://sketchfab.com/3d-models/2019-hyundai-kona-20896e8928d943dabcaaf67dbb53c9da
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Jeep Willys · Jeep Willys by mauro.zampaoli (https://sketchfab.com/mauro.zampaoli)
+https://sketchfab.com/3d-models/jeep-willys-7c1f9f951ac5432584f0c36199c8d6fc
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Kia Soul · Kia Soul by actualmattjones (https://sketchfab.com/271films)
+https://sketchfab.com/3d-models/kia-soul-95f6b0ec50654c7099db3a34d2ce516f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+KTM X-Bow R · KTM X-Bow R (carbon) by RIKreationsDesign (https://sketchfab.com/RIKreationsDesign)
+https://sketchfab.com/3d-models/ktm-x-bow-r-carbon-4aa52de4b0704e1cbdd3456cc2f1ebe6
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Countach · Lamborghini Countach by Christopher_Gaming (https://sketchfab.com/Christopher_Gaming)
+https://sketchfab.com/3d-models/lamborghini-countach-1f039a42be0842ef9caa497623d63d1d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Murciélago · Lamborghini Murcielago by ALEX .STD (https://sketchfab.com/alexnazario63)
+https://sketchfab.com/3d-models/lamborghini-murcielago-096f14bb6b0747d88132880abbdb160e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lexus SC300 · Lexus SC300 1993 by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/lexus-sc300-1993-2070ca6185464d8f9dd44a59e674392b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lincoln Mks · 2009 Lincoln MKS by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2009-lincoln-mks-9eaeafc13c1342c18e950f7dbefa6292
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lincoln Town Car · 2003 Lincoln Town Car by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2003-lincoln-town-car-29e962affe704611ae0ae614fd5a1794
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Maserati MC12 · maserati mc12 by amogusstrikesback (https://sketchfab.com/amogusstrikesback)
+https://sketchfab.com/3d-models/maserati-mc12-6ab8e9739e6f45c495e03ce5fe64157e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Maybach Exelero · Maybach Exelero by mr_mult (https://sketchfab.com/mr_mult)
+https://sketchfab.com/3d-models/maybach-exelero-212109091c4943a9843c6244a368f7ff
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+
+Mazda Chantez · Mazda Chantez by Yuuri500JP (https://sketchfab.com/Tonnkatu500.jp)
+https://sketchfab.com/3d-models/mazda-chantez-49b41c07ae014d489f1a93d4710d66a8
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz 300 SL · Mercedes Benz 300 SL by Víctor Hernández (https://sketchfab.com/victorhugohc)
+https://sketchfab.com/3d-models/mercedes-benz-300-sl-f178094881794c81b4dcf0b89f744a3f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW 1M · Bmw 1m by David.3D.Art (https://sketchfab.com/David.3D.models)
+https://sketchfab.com/3d-models/bmw-1m-f0ac8fa9bf1e4d79a03a4a3ea6d24afa
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW M1 · Bmw M1 Procar by Todor Malakchiev (https://sketchfab.com/todormalakchiev)
+https://sketchfab.com/3d-models/bmw-m1-procar-16e5bc3a62ab4b78a0ef95579a09a67c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz S-Class · Mercedes S-class by SipanBareyan (https://sketchfab.com/sipanbareyan)
+https://sketchfab.com/3d-models/mercedes-s-class-8095e37cc664438d9e0995481280da97
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz SLR · Mercedes SLR by larryvm (https://sketchfab.com/larryvm)
+https://sketchfab.com/3d-models/mercedes-slr-872db2c3aed1445fbd8a2fa629c2d9aa
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mini Cooper · mini cooper by popup_0509 (https://sketchfab.com/popup_0509)
+https://sketchfab.com/3d-models/mini-cooper-1d4b375df33a4bd4b2ad226c69951219
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mini Countryman · 2017 Mini Countryman by razor24 (https://sketchfab.com/razor24)
+https://sketchfab.com/3d-models/2017-mini-countryman-8d5fd459a54d4a529c2be4c7ac444b01
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mitsubishi Mirage · 2020 Mitsubishi Mirage Facelift by Ray2007ben (https://sketchfab.com/Ray2007ben)
+https://sketchfab.com/3d-models/2020-mitsubishi-mirage-facelift-35965c7eb6804ce9884e39ae353b68f2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mitsubishi Starion · Mitsubishi Starion GSR-VR by All-Wide (https://sketchfab.com/dsm350)
+https://sketchfab.com/3d-models/mitsubishi-starion-gsr-vr-56c780a9e82b4c739517a13b98a8e77a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan 200SX · Nissan 200SX Silvia S14 by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/nissan-200sx-silvia-s14-f2a917a924734a89a020e7f970e55e7c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan 350 Z · Nissan 350z by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/nissan-350z-18c081f765854d249bb8dc580a1e9f7c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Altima · Nissan-altima 2020 by reeree555 (https://sketchfab.com/reeree555)
+https://sketchfab.com/3d-models/nissan-altima-2020-94881b4e3c2b49b9a22cb23f9b60fa30
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Laurel · Nissan Laurel c33 by Fastomas (https://sketchfab.com/Fastomas)
+https://sketchfab.com/3d-models/nissan-laurel-c33-766d3b36953c4a79a7f2453d1031d9e3
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Murano · 2008 Nissan Murano Z50 by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/2008-nissan-murano-z50-a0ae47edf24b4e8ea3b4d66afd70a95e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Rogue · 2014 Nissan Rogue (X- Trail) by Carz_s13 (https://sketchfab.com/carzgfx)
+https://sketchfab.com/3d-models/2014-nissan-rogue-x-trail-e32dd7e919b84cf09ed542adaa0a2dd3
+CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+
+Nissan Silvia · Nissan Silvia S15 by LePoint_BAT (https://sketchfab.com/LePointBAT)
+https://sketchfab.com/3d-models/nissan-silvia-s15-303d09ecd51643dda8512a9d55e4271e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Sky Line · Nissan Skyline R34 GT-R by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/nissan-skyline-r34-gt-r-ff8fb2251dfa4bb9979e7022c5a6666c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Sylphy · Nissan Sylphy ev 2018 by Davidson (https://sketchfab.com/a0930582398)
+https://sketchfab.com/3d-models/nissan-sylphy-ev-2018-26b14a10024e4a3ca5f27af75b0d6d88
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Peugeot 205 · Peugeot 205 Turbo 16 Rally Raid by Dani Satellite (https://sketchfab.com/dani-satellite)
+https://sketchfab.com/3d-models/peugeot-205-turbo-16-rally-raid-615aa16e2f1946f48bc3aca64e97b618
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Peugeot 405 · 1994 Peugeot 405 GLX (facelift version) by Mehrdad995 (https://sketchfab.com/Mehrdad995GTa)
+https://sketchfab.com/3d-models/1994-peugeot-405-glx-facelift-version-b9b69099434c45bdb3265417dd720752
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Plymouth Barracuda · Plymouth Barracuda by AlaPasta (https://sketchfab.com/ATK-G)
+https://sketchfab.com/3d-models/plymouth-barracuda-ebd9a16357924d1b841822ccdd4cfa8a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Pontiac G5 · Pontiac G5 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/pontiac-g5-14c7c5d33a264a9c8de921aa77487941
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 718 Cayman GT4 RS · Porsche 718 Cayman GT4 RS by Khetog (https://sketchfab.com/Khetog)
+https://sketchfab.com/3d-models/porsche-718-cayman-gt4-rs-a71b6d54f71f43e28c019cdb42be55b9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 911 · Porsche 911™ by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/porsche-911tm-af7da24733ee4ccfa0adc1c6fdfd3984
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Renault 5 Turbo · Renault 5 Turbo by Alex (https://sketchfab.com/kevincallofdutyyt)
+https://sketchfab.com/3d-models/renault-5-turbo-d316d14bc56c4e88b77390ddd6c4cc87
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Rimac Concept One · Rimac Concept One by aizataizma (https://sketchfab.com/aizataizma)
+https://sketchfab.com/3d-models/rimac-concept-one-31d8d36e371643d1a6cbd21a21a3de25
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Subaru Impreza WRX STi · Subaru Impreza WRX STI by Christopher_Gaming (https://sketchfab.com/Christopher_Gaming)
+https://sketchfab.com/3d-models/subaru-impreza-wrx-sti-b47d5a1932e348adb1544ba4c064db80
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota C-HR · Toyota CHR by Mi-tO (https://sketchfab.com/metehanyilmaz33)
+https://sketchfab.com/3d-models/toyota-chr-312877a5f15e48839c8e7d1476f64850
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Crown Super · Toyota Crown Super Deluxe Mild Hybrid by Thomas Roland Andrasfi (https://sketchfab.com/andrasfi1027)
+https://sketchfab.com/3d-models/toyota-crown-super-deluxe-mild-hybrid-6e357d856df44d98a615cac1d0c30b56
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Mark II · Toyota Mark II Jzx100 by own.guest (https://sketchfab.com/own.guest)
+https://sketchfab.com/3d-models/toyota-mark-ii-jzx100-383483429d0e43378b7e049804b08fc4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Triumph Dolomite Sprint · Triumph Dolomite Sprint by Fishboe (https://sketchfab.com/ministephen)
+https://sketchfab.com/3d-models/triumph-dolomite-sprint-f809616e219a406a8c2feaf3a00b9fc9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Triumph TR4 · Triumph TR4 by freeReef (https://sketchfab.com/freeReef)
+https://sketchfab.com/3d-models/triumph-tr4-0e249864d1df49818ef2c03c336a934c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volkswagen Golf GTI · Volkswagen Golf GTI by giuffridamassimino (https://sketchfab.com/giuffridamassimino)
+https://sketchfab.com/3d-models/volkswagen-golf-gti-d576cd566ab74a37bfb4168c5348c21a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volkswagen Golf R · 2018 Volkswagen Golf R by Carz_s13 (https://sketchfab.com/carzgfx)
+https://sketchfab.com/3d-models/2018-volkswagen-golf-r-74581ab4a1ac46e1a3a22d3575978dea
+CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+
+Volkswagen Scirocco · VW Scirocco by marioSF (https://sketchfab.com/marioSF)
+https://sketchfab.com/3d-models/vw-scirocco-9e7ea3e076e844c88c16092440413765
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volvo 850 · Volvo 850 BTCC (1995, Saloon) by madizon (https://sketchfab.com/madizon)
+https://sketchfab.com/3d-models/volvo-850-btcc-1995-saloon-06514b837a664db3be7260df12832d22
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volvo V70 · volvo v70 by Dennis Andersson (https://sketchfab.com/bigslavehd)
+https://sketchfab.com/3d-models/volvo-v70-6a1aed1ffa8741e292d5b9043fdaaf9c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+ZAZ 968 · ZAZ968M by ninngennnokuzu (https://sketchfab.com/ninngennnokuzu)
+https://sketchfab.com/3d-models/zaz968m-299fe0ba93ed4617a019edbee026337e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Zenvo ST1 · Zenvo St1 by Steven B (https://sketchfab.com/stevenb)
+https://sketchfab.com/3d-models/zenvo-st1-21779cfdabb44a9a83aad24229928dc1
+CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Alfa Romeo Giulietta · Alfa Romeo Giulietta 2010 by 3DDomino (https://sketchfab.com/3DDomino)
+https://sketchfab.com/3d-models/alfa-romeo-giulietta-2010-32a03e40a00443b98d096662df0724af
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Alfa Romeo Spider · Alfa Romeo Spider by Nommoc (https://sketchfab.com/kikumi)
+https://sketchfab.com/3d-models/alfa-romeo-spider-c7d2ea0a66094d1aa68c2715722a090b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ariel Nomad · Ariel Nomad by clgreene86 (https://sketchfab.com/clgreene86)
+https://sketchfab.com/3d-models/ariel-nomad-a78c2c0ab09f4da4bfeb73320d53b6c7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi RS6 · AUDI RS6 by Lhawetto (https://sketchfab.com/pippinudenovo)
+https://sketchfab.com/3d-models/audi-rs6-78fdc001b19042acabfd2629a2b0388f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Bugatti Centodieci · Bugatti Centodieci by theo9728 (https://sketchfab.com/theo9728)
+https://sketchfab.com/3d-models/bugatti-centodieci-a875c1c0b22f40b98dbfdd65d3900cf4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Cadillac CTS · Cadillac CTS (2003) by 3DDomino (https://sketchfab.com/3DDomino)
+https://sketchfab.com/3d-models/cadillac-cts-2003-b2513829cdf4410daf821ade477e657c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Avalanche · Chevrolet Avalanche 4x4 Z71 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/chevrolet-avalanche-4x4-z71-514b5924a79542789f16cfa600c8cfb7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Malibu · Chevrolet Malibu 82 by Neakster (https://sketchfab.com/Neakster)
+https://sketchfab.com/3d-models/chevrolet-malibu-82-30705ef951a64da9bedd426d0d3aab70
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Silverado · 1990 Chevrolet Silverado by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/1990-chevrolet-silverado-4f0be9e1584847a680910553f9b41599
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Citroën C1 · Citroen C1 by 3DDomino (https://sketchfab.com/3DDomino)
+https://sketchfab.com/3d-models/citroen-c1-334053c217c749c2ab12f664050c9435
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Dodge Polara · Dodge Polara by LastDies (https://sketchfab.com/lastdies)
+https://sketchfab.com/3d-models/dodge-polara-f032f5811f4a4b62b6dfd22e512c15ed
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Dodge Ram 3500 · 2013 Dodge Ram 3500 Single Cab by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2013-dodge-ram-3500-single-cab-40604d4eb4f3454685e66a77e447f23e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 250 GTO · 1964 Ferrari 250 GTO by dagtholander (https://sketchfab.com/dagtholander)
+https://sketchfab.com/3d-models/1964-ferrari-250-gto-849c88c65911496d92363dc2980f6f4e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 488 · Ferrari 488 Challenge by samsidparty (https://sketchfab.com/samsidparty)
+https://sketchfab.com/3d-models/ferrari-488-challenge-c8aea08e6ed2478097a07702605c90f4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 488 Pista · Ferrari 488 Pista by 592818 (https://sketchfab.com/592818)
+https://sketchfab.com/3d-models/ferrari-488-pista-0045292de2114f0c83a9e5413eb043d4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Fiat 126 · Fiat 126p by Victorine Dauwe (https://sketchfab.com/Victorine)
+https://sketchfab.com/3d-models/fiat-126p-9ba27f991d0d45ef96180483ea03f34c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Explorer · Ford Explorer ST by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/ford-explorer-st-a47d2d8c83b44d348329dba8f92d1adc
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Civic Dx · 1995 Honda Civic DX by substep (https://sketchfab.com/substep)
+https://sketchfab.com/3d-models/1995-honda-civic-dx-6a8799c153ce474a94d8388ed1ee0290
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Jaguar E-Type · Jaguar E_TYPE by Nommoc (https://sketchfab.com/kikumi)
+https://sketchfab.com/3d-models/jaguar-e-type-32aa25ea6e1b40f395b2aff33ca0a279
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Jaguar I-Pace · Jaguar I-pace Concept by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/jaguar-i-pace-concept-3ea106994ec9442eb4b72906026fa215
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Koenigsegg Gemera · Free Koenigsegg Gemera by Desiccated_Lemon (https://sketchfab.com/Desiccated_Lemon)
+https://sketchfab.com/3d-models/free-koenigsegg-gemera-8bae74bd359940508717afb5c1f212a3
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Countach LP500S · Lamborghini Countach lp500s - Special 500k views by SDC PERFORMANCE™️ (https://sketchfab.com/3Duae)
+https://sketchfab.com/3d-models/lamborghini-countach-lp500s-special-500k-views-32e9ee8d129e4c2992e1753b4fc3094c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mazda BT50 · Mazda BT-50 by MazProto6 (7) (https://sketchfab.com/MazProto7)
+https://sketchfab.com/3d-models/mazda-bt-50-b68cd04287de4231bf6ac83b0e417958
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mazda CX-5 · Mazda CX-5 by tnnv (https://sketchfab.com/tnnv)
+https://sketchfab.com/3d-models/mazda-cx-5-0ca0354c7b2a41bbb84c835ff046e8e5
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercury Montego · 1970 Mercury Montego by everhard (https://sketchfab.com/everhard)
+https://sketchfab.com/3d-models/1970-mercury-montego-96b128d2d66e47ec944114d2aeb705ec
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Sentra · Nissan Sentra B17 by Davidson (https://sketchfab.com/a0930582398)
+https://sketchfab.com/3d-models/nissan-sentra-b17-4e261bd2d93a438ebdabf8cc6b41cf58
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Peugeot 3008 · Peugeot 3008 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/peugeot-3008-3e5e14fdb1f94f25a5b572caf518f55d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Plymouth Prowler · Plymouth Prowler by rSquare (https://sketchfab.com/rSquare)
+https://sketchfab.com/3d-models/plymouth-prowler-c99ebaf97ba94b238dbecd97092da18d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 911 GT3 · Porsche 911 GT3 by ChevroletSS (https://sketchfab.com/ChevroletSS)
+https://sketchfab.com/3d-models/porsche-911-gt3-78d5c47ab2554c2592b7e499179a0792
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Renault Twizy · Renault Twizy by maguimingo (https://sketchfab.com/maguimingo)
+https://sketchfab.com/3d-models/renault-twizy-fc5b89231f664f398e01b6ac39f7222a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Scion xB · Scion xB by ANDREO12 (https://sketchfab.com/ANDREO12)
+https://sketchfab.com/3d-models/scion-xb-e1feb0d54f734e4d99276baf5e9c9a0c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+SsangYong Rodius · Ssangyong rodius 2010 by carlos.vitor0811 (https://sketchfab.com/carlos.vitor0811)
+https://sketchfab.com/3d-models/ssangyong-rodius-2010-557e5755c71d497083d2b981cf97c2eb
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+SSC Tuatara · SSC_Tuatara by 592818 (https://sketchfab.com/592818)
+https://sketchfab.com/3d-models/ssc-tuatara-5ff9fa8d088e41328f7b96f57590e4a4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Celica · Toyota Celica ST205 GT4 by Rtag63 (https://sketchfab.com/Rtag63)
+https://sketchfab.com/3d-models/toyota-celica-st205-gt4-af4fec1626f047339857d98b4f0f7273
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Cresta · Toyota Cresta by Kajb (https://sketchfab.com/KajbDrift)
+https://sketchfab.com/3d-models/toyota-cresta-72ef8420a6314e12a4d106e1bf28c6bc
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volkswagen T-1 · VW T1 by joop.hermans (https://sketchfab.com/joop.hermans)
+https://sketchfab.com/3d-models/vw-t1-ca63758a97804d81bdcb5e15cb369b77
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Abarth 500 · abarth500_assetto_corse by Xeeter (https://sketchfab.com/Xeetert)
+https://sketchfab.com/3d-models/abarth500-assetto-corse-18d603a1f4b149d1b232563eba466a8a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+AC Cobra · Shelby AC Cobra 289 by 𝙎𝙍𝙏 𝙋𝙚𝙧𝙛𝙤𝙢𝙖𝙣𝙘𝙚™ (https://sketchfab.com/TheRealSRT)
+https://sketchfab.com/3d-models/shelby-ac-cobra-289-381d05a190a444d3b5b072703040a00a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Alpina B10 · BMW Alpina B10 E39 (free download) by Ciasny (https://sketchfab.com/Ciasny)
+https://sketchfab.com/3d-models/bmw-alpina-b10-e39-free-download-113469cb9f184bfd9b8d43f8c9fed4e1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi Q3 Sportback · AUDI Q3 SPORTBACK by simonovstepann37 (https://sketchfab.com/3dcarsforyou)
+https://sketchfab.com/3d-models/audi-q3-sportback-a0159b9bee094c2d8f9b9d5694c94f45
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BAC Mono · Bac mono by Emre Çınar (https://sketchfab.com/emrecnarr)
+https://sketchfab.com/3d-models/bac-mono-799dba7559e64b4c85764590c7197761
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW X5 M · 2020 BMW X5 M Competition by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2020-bmw-x5-m-competition-9b211d525797457e988c903f67d0b753
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Buick Skylark · 1953 Buick Skylark Convertible by everhard (https://sketchfab.com/everhard)
+https://sketchfab.com/3d-models/1953-buick-skylark-convertible-2c60afeb98c3492f8007ac509de7698b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Cadillac XT4 · Cadillac xt4 2018 by Davidson (https://sketchfab.com/a0930582398)
+https://sketchfab.com/3d-models/cadillac-xt4-2018-a116497563b347b39e8c93ebc76a2d70
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Aveo · Chevrolet Aveo Sonic 2012 by monsefzz (https://sketchfab.com/monsefzz)
+https://sketchfab.com/3d-models/chevrolet-aveo-sonic-2012-ea9b76d859204ed0a954a2afe55319a7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet C-10 · 1983 Chevrolet C10 by korsun (https://sketchfab.com/korsun)
+https://sketchfab.com/3d-models/1983-chevrolet-c10-14116da06a65420db32b585466061d31
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Damas · Chevrolet Damas by own.guest (https://sketchfab.com/own.guest)
+https://sketchfab.com/3d-models/chevrolet-damas-70f8556e4b3840e7b975f0e000b54757
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet S10 · Chevrolet S10 by Luquita (https://sketchfab.com/speedmodel)
+https://sketchfab.com/3d-models/chevrolet-s10-2c2fcccdd96948aaa655f936aa325f0d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chrysler New Yorker · Chrysler - New Yorker 1971 by lokeig (https://sketchfab.com/lokeig)
+https://sketchfab.com/3d-models/chrysler-new-yorker-1971-3a19f19092614c8cb36d1420288abe21
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 166 · 1948 Ferrari 166 MM Barchetta by SantyFrow (https://sketchfab.com/santyfrow)
+https://sketchfab.com/3d-models/1948-ferrari-166-mm-barchetta-afdc016cbd5741429f0e2d910b67db61
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 348 TB · Ferrari 348TB by Artem P (https://sketchfab.com/temp0.crazy)
+https://sketchfab.com/3d-models/ferrari-348tb-6dacb03f644d49dcb86735b8a080ea6c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari SF90 · ferrari sf90 by theo9728 (https://sketchfab.com/theo9728)
+https://sketchfab.com/3d-models/ferrari-sf90-af940e71d82b4887a8281fd78f3ec627
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Fiat 1300 · Fiat 1300 by 3DDomino (https://sketchfab.com/3DDomino)
+https://sketchfab.com/3d-models/fiat-1300-774522f085b541faa6300d3d04f9f0dd
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Fiat 500 Abarth · Fiat 500 Abarth by attix84work (https://sketchfab.com/attix84work)
+https://sketchfab.com/3d-models/fiat-500-abarth-c14dac5368f94dc886dbdd78e0cd9644
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Fiat 850 S · Fiat 850 Spider by Lucas Soler (https://sketchfab.com/lucassoler)
+https://sketchfab.com/3d-models/fiat-850-spider-8ea03b3cbb9f439ea82a68ddbeb5f6ae
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Capri · Ford capri by 3DDomino (https://sketchfab.com/3DDomino)
+https://sketchfab.com/3d-models/ford-capri-3fa78b010a834ded8649bd591b87dfc8
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Country · Ford Country Sedan 1962 by Dodocaedro (https://sketchfab.com/Dodocaedro)
+https://sketchfab.com/3d-models/ford-country-sedan-1962-8eebf01fb1c14f6d88ddd47fa77f5ccb
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Crown Victoria · Ford Crown Victoria by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/ford-crown-victoria-76d7f3373a5548ef86821c95c68fbe55
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Expedition · 2020 Ford Expedition by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2020-ford-expedition-726cf283cc6b409b8351a03a6da90209
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford F-150 · 2013 Ford F150 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2013-ford-f150-b83cf6d1b2764be0b86236b1ef710b6a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Accord · 2018 Honda Accord by roflowhale (https://sketchfab.com/roflowhale)
+https://sketchfab.com/3d-models/2018-honda-accord-54c227442c4b42dfbaa25e474ad9d736
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Acty · Honda Acty Ha3 by David.3D.Art (https://sketchfab.com/David.3D.models)
+https://sketchfab.com/3d-models/honda-acty-ha3-58e7efac08a54a2b9a163bf194cb2a5c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Civic Si · 2012 Honda Civic Si by SpoonSports (https://sketchfab.com/boombasslord)
+https://sketchfab.com/3d-models/2012-honda-civic-si-78afe4fc7bfe419d87ec6aed8963a890
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda S800 · Honda s800 by Alexios Apokaukos (https://sketchfab.com/Alexios_Apokaukos)
+https://sketchfab.com/3d-models/honda-s800-fa6c6113f1e34d9baaff80b5b586a25d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Jaguar D-Type · Jaguar D-Type Silk Cut by Samuel Rodgers 3D (https://sketchfab.com/samuelrodgers)
+https://sketchfab.com/3d-models/jaguar-d-type-silk-cut-755679d07f184145b7f2b38cb2ee649c
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+
+Lada Samara · Lada Samara Vaz 2108 by CristianMFQ (https://sketchfab.com/cristianFQ)
+https://sketchfab.com/3d-models/lada-samara-vaz-2108-8fea11575f0845fa99e7db14ecb23fe2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Countach LPI 800-4 · 2021 Lamborghini Countach LPI 800-4 by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/2021-lamborghini-countach-lpi-800-4-d76b94884432422b966d1a7f8815afb5
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Sián · Lamborghini-Sian by hartwelkisaka (https://sketchfab.com/hartwelkisaka)
+https://sketchfab.com/3d-models/lamborghini-sian-0763ec4a816f4025a3986d9ef552069f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lexus GS · Lexus GS350 F Sport L10 2013 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/lexus-gs350-f-sport-l10-2013-54fd179cb30a414f81eceeb854343bf3
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lincoln Continental · 2018 Lincoln Continental by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2018-lincoln-continental-52d39390a03a4c81824adf7309aac3de
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lincoln Navigator · 2019 Lincoln Navigator by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2019-lincoln-navigator-1da79a33e49d4d2eabc5b5cbac578adf
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Maserati Gran Turismo · Maserati Granturismo Mc Stradale by Marcos Gigena (https://sketchfab.com/MarcosGigena)
+https://sketchfab.com/3d-models/maserati-granturismo-mc-stradale-c4aa1cf6461048e3b75a77ff027f90c6
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+McLaren 600LT Spider · McLaren_600LT_Spider_MSO by bluebrid.gaming (https://sketchfab.com/bluebrid.gaming)
+https://sketchfab.com/3d-models/mclaren-600lt-spider-mso-3b23cfe78be74f6eb7b8d18330345e2e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+McLaren Speedtail · 2019-mclaren-speedtail by F-22GOD (https://sketchfab.com/F-22GOD)
+https://sketchfab.com/3d-models/2019-mclaren-speedtail-1e010914e3464c3e8e924a05bd50dbee
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz 300 SLR · Mercedes Benz 300 SLR by dagtholander (https://sketchfab.com/dagtholander)
+https://sketchfab.com/3d-models/mercedes-benz-300-slr-4f0a45e5381b45f3a1bf37dc88fc6d30
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz A-Класс · Mercedes-Benz A45 AMG 2018 by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/mercedes-benz-a45-amg-2018-9482f251f9c34a6e91d7777db5934cfc
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz E-Класс · 2018 Mercedes Benz E63 AMG S Wagon by SINNIK (https://sketchfab.com/sinnik)
+https://sketchfab.com/3d-models/2018-mercedes-benz-e63-amg-s-wagon-da7dc289aeee4c8590762a1218b1bc6d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz GLB AMG · Mercedes GLB AMG by RADMATTER12 (https://sketchfab.com/RADMATTER12)
+https://sketchfab.com/3d-models/mercedes-glb-amg-8e5418418908427b997e429e02dfafc4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz GLS · Mercedes Benz GLS 580 by Joses2009 (https://sketchfab.com/Joses2009)
+https://sketchfab.com/3d-models/mercedes-benz-gls-580-b5af1a627724412aafca863feab06095
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz ML · Mercedes ML by [CRAKKER] (https://sketchfab.com/jajugagu9)
+https://sketchfab.com/3d-models/mercedes-ml-920f994daf2c4c25986a246135ba7767
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz SLR McLaren · Mercedes Benz SLR Mclaren 3D model by IPfuentes (https://sketchfab.com/IPfuentes)
+https://sketchfab.com/3d-models/mercedes-benz-slr-mclaren-3d-model-378c7f3227a24ebe9859b4f9b936b2ef
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz SLS AMG · 2012 Mercedes Benz SLS AMG Roadster by the_86_guy (https://sketchfab.com/the_86_guy)
+https://sketchfab.com/3d-models/2012-mercedes-benz-sls-amg-roadster-d9dc4af4a6e645b19ebd7d423870e0f7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mini Hatch · Mini Hatch Cooper S by AR Quick Look USDZ (https://sketchfab.com/pewcus-tunbek-4Buvso)
+https://sketchfab.com/3d-models/mini-hatch-cooper-s-52b5107fe51b45a2bdd1b981f8dc5da1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mitsubishi Evolution · Mitsubishi Evolution by Modelos 3D (https://sketchfab.com/francoonahueel)
+https://sketchfab.com/3d-models/mitsubishi-evolution-b5d7dd0a352940e990a32f95867b0d82
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Fairlady Z · Nissan Fairlady Z S30(240Z) 1978 by Lexyc16 (https://sketchfab.com/Lexyc16)
+https://sketchfab.com/3d-models/nissan-fairlady-z-s30240z-1978-0d9286ebb8cc426e993e1d398b874a34
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Leaf · Nissan Leaf 2018 by yokada000 (https://sketchfab.com/yokada000)
+https://sketchfab.com/3d-models/nissan-leaf-2018-424e21ec6667481eb86a7faf59061843
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Navara · Nissan Navara 2017 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/nissan-navara-2017-44e16c3ad2c14349b1596f3b1c6e4b37
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Opel Speedster · Opel Speedster by dmitry04 (https://sketchfab.com/dmitry04)
+https://sketchfab.com/3d-models/opel-speedster-540d6efc64174d6fb66c109e9aaf363c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Peugeot 2008 · 2020 Peugeot 2008 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2020-peugeot-2008-93efd164d3374295a8ac04c36e329429
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Pontiac Bonneville · 1968 Pontiac Bonneville Custom by everhard (https://sketchfab.com/everhard)
+https://sketchfab.com/3d-models/1968-pontiac-bonneville-custom-152f2ab0b82c4d02ab59e2307cff29df
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Pontiac Fiero · Pontiac Fiero GT 1987 by loadversus (https://sketchfab.com/loadversus)
+https://sketchfab.com/3d-models/pontiac-fiero-gt-1987-7ec4815d28124814bbbfb4fb80d6a619
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Pontiac Gto · 1965 Pontiac GTO 6.5L Muscle Car by Andrew Remeniski (https://sketchfab.com/ajremeniski1)
+https://sketchfab.com/3d-models/1965-pontiac-gto-65l-muscle-car-b8e67c62115d44ea922a1a2c56cee2eb
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 356 · Porsche 356 (high poly) by Sergey Egelsky (https://sketchfab.com/egelsky)
+https://sketchfab.com/3d-models/porsche-356-high-poly-6048744a250e44c9bc3081ca1825a907
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 959 · Porsche 959 by Alexios Apokaukos (https://sketchfab.com/Alexios_Apokaukos)
+https://sketchfab.com/3d-models/porsche-959-0530aa8fa4b74427a71c961a5bdd7087
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Rolls-Royce Silver Cloud · Rolls Royce Silver Cloud by bluoppVR (https://sketchfab.com/bluoppVR)
+https://sketchfab.com/3d-models/rolls-royce-silver-cloud-ad12592850754489896ba42fb4f2fe06
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Saab 9-5 · SAAB 9-5 blue sedan of 1997-2001 by blendffnike (https://sketchfab.com/blendffnike)
+https://sketchfab.com/3d-models/saab-9-5-blue-sedan-of-1997-2001-4db0bcbc183a452eb3ef692cce2fe36f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Subaru BRZ · Subaru brz by Ashkan.Khelghati (https://sketchfab.com/Ashkan.Khelghati)
+https://sketchfab.com/3d-models/subaru-brz-d63ec738b71d4435898dcdef55a2f483
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Chaser · Toyota Chaser TourerV by Swiss_Fox (https://sketchfab.com/Swiss_Fox)
+https://sketchfab.com/3d-models/toyota-chaser-tourerv-ecc85a571cb64a2f94b77fae1d975b64
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Corolla AE86 · Toyota Corolla AE86 by IZZ08 (https://sketchfab.com/faizmikey333)
+https://sketchfab.com/3d-models/toyota-corolla-ae86-928ff8b1c8014aeaa76bbc547718bc76
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Crown · toyota crown 90s by fauziskecthfab (https://sketchfab.com/fauziskecthfab)
+https://sketchfab.com/3d-models/toyota-crown-90s-a0feb719f9c34f42ac79932331277a07
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Mark · Toyota mark2 by Karevus (https://sketchfab.com/kaliukh)
+https://sketchfab.com/3d-models/toyota-mark2-dea3a34d59094419b2c64929d38029ef
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Tacoma · 2019 Toyota Tacoma by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2019-toyota-tacoma-8bb91f037ec64151ba72279c50ce5c20
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Tercel · Toyota Tercel by Ashkelon (https://sketchfab.com/Ashkelon)
+https://sketchfab.com/3d-models/toyota-tercel-02a509baed044eabb70cdab7d3bb7bb0
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+UAZ 469 · UAZ-469 (A-469) by strannik961 (https://sketchfab.com/strannik961)
+https://sketchfab.com/3d-models/uaz-469-a-469-bb90dcb38f8e4a2d89a681320266e737
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volkswagen Touareg · Volkswagen Touareg by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/volkswagen-touareg-07c302e35be64fd5acd20d0e06f5b26a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volkswagen Transporter · Volkswagen Transporter T1 by Render at Night (https://sketchfab.com/Render_at_Night)
+https://sketchfab.com/3d-models/volkswagen-transporter-t1-882d41cabe7644a6b53d6760282bf2eb
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volvo XC90 · Volvo XC90 by Staks (https://sketchfab.com/staks.ru)
+https://sketchfab.com/3d-models/volvo-xc90-10f799e0228d4720837b10746fb7669b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi S4 · Audi S4 2000 by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/audi-s4-2000-5357410a5ad34b64986f493f50b512c1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi S5 · Audi S5 MKS by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/audi-s5-mks-438530b19a2e49a29a75d136d64e11c2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+BMW X4 · BMW X4-2020 by alexking.can (https://sketchfab.com/alexking.can)
+https://sketchfab.com/3d-models/bmw-x4-2020-ad5775470de04eebbbde01ce5575cec2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Cadillac CT5 · Cadillac CT5 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/cadillac-ct5-fee53419bf07472abec92f155de467a7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 812 Superfast · Ferrari 812 Superfast by samsidparty (https://sketchfab.com/samsidparty)
+https://sketchfab.com/3d-models/ferrari-812-superfast-4b25e16371e945719463fa475449d0b4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Mondeo · 2007 Ford Mondeo by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2007-ford-mondeo-627343b00fcf4d3b831932578867c032
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ford Mustang MACH1 · Ford Mustang Mach 1 (free model) by Aidan6604 (https://sketchfab.com/Aidan6604)
+https://sketchfab.com/3d-models/ford-mustang-mach-1-free-model-f16c3daf03e84b49b4075d51767226dd
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hennessey Venom GT · Hennessey Venom Gt by unleasharun (https://sketchfab.com/unleasharun)
+https://sketchfab.com/3d-models/hennessey-venom-gt-b28339f1434b42c29e768074bdacdb5b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Hillman Imp · Hillman Imp by OboShape (https://sketchfab.com/OboShape)
+https://sketchfab.com/3d-models/hillman-imp-b8f9006e78ed4e44bee94f470aca753d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Accord Euro-R · Honda Accord Euro R by DatMugenDude (https://sketchfab.com/335188)
+https://sketchfab.com/3d-models/honda-accord-euro-r-faab251f15c44d73ba81d2ba1ec9faa9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Honda Civic EX · Honda Civic EX Sedan by SpoonSports (https://sketchfab.com/boombasslord)
+https://sketchfab.com/3d-models/honda-civic-ex-sedan-d4ece2ac855b40d3823f053b49301fa6
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Isuzu D-Max · 2021 Isuzu D-Max by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2021-isuzu-d-max-5b4443c246b34b79bb2504c4c4a87f1a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Centenario · Lamborghini Centenario Roadster SDC by SDC PERFORMANCE™️ (https://sketchfab.com/3Duae)
+https://sketchfab.com/3d-models/lamborghini-centenario-roadster-sdc-938d3e3642cf4ea895c62c2a4bf6fc08
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Diablo · Lamborghini Diablo SV 1998 by Samantha Smith (https://sketchfab.com/Samantha_Smith)
+https://sketchfab.com/3d-models/lamborghini-diablo-sv-1998-ebbd0d5fab0f4d088a8af10b4b94ac54
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lexus RX · Lexus RX450h by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/lexus-rx450h-40a8a1c9f57f48059db8c6e3c0c3e65b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lotus Esprit Turbo · Lotus Esprit Turbo 1983 by Shogos_esprit (https://sketchfab.com/Shogos_esprit)
+https://sketchfab.com/3d-models/lotus-esprit-turbo-1983-886bcf8ce52f46e3b36115e01319ec44
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lotus Seven · Lotus- Seven by perceval-66 (https://sketchfab.com/perceval-66)
+https://sketchfab.com/3d-models/lotus-seven-d4d94af953134786851eec3ce6ca3061
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz 170 S · mercedes benz 170s (Free Model ) by javadbayat (https://sketchfab.com/javadbayat)
+https://sketchfab.com/3d-models/mercedes-benz-170s-free-model-0e105d035e4f47f2b42ca6a430b9960a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz EQE AMG · Mercedes Benz EQE AMG by Casacade Models (https://sketchfab.com/CasacadeOperations)
+https://sketchfab.com/3d-models/mercedes-benz-eqe-amg-1f1dfa0adfc943039d3870a5b958f069
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Renault Clio · Renault-clio by Sxi.Sai (https://sketchfab.com/Sxi.Sai)
+https://sketchfab.com/3d-models/renault-clio-67b8d2229a474282959af3358e2e44e7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Scion Tc · Scion tC by SpoonSports (https://sketchfab.com/boombasslord)
+https://sketchfab.com/3d-models/scion-tc-3562c939b9a84537b72ecba87c8b7ab1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Škoda Kamiq · Skoda Kamiq GT 2020 by RADMATTER12 (https://sketchfab.com/RADMATTER12)
+https://sketchfab.com/3d-models/skoda-kamiq-gt-2020-c45d77b41a814ab98a361a6f3fa855fb
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Avanza · Toyota Avanza Car 3d by PURPLE0972X (https://sketchfab.com/Purple0972)
+https://sketchfab.com/3d-models/toyota-avanza-car-3d-ddf3743fdca84acc9d295a3005586c42
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Hilux · Toyota Hilux 2007 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/toyota-hilux-2007-0234ebed01ee4b87affed0e58673247e
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volkswagen Golf · volkswagen golf 1974 by YunaOthmer (https://sketchfab.com/YunaOthmer)
+https://sketchfab.com/3d-models/volkswagen-golf-1974-d03e403834e84095b30982b59ec3fde7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volkswagen Passat · 2020 Volkswagen Passat by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/2020-volkswagen-passat-b6c08f2339b14f0b873cd36a96165da2
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+AMC Pacer · car AMC Pacer 1975 by emelyarules (https://sketchfab.com/emelyarules)
+https://sketchfab.com/3d-models/car-amc-pacer-1975-a3f8887b0b724ef58b387ac4c18fe2af
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi A1 · Audi A1 by lazercar (https://sketchfab.com/lazercar)
+https://sketchfab.com/3d-models/audi-a1-36d164ee6086420494e20287f442971f
+CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+
+Audi R8 V10 · Audi r8_v10 by 3dShare2021 (https://sketchfab.com/3dShare2021)
+https://sketchfab.com/3d-models/audi-r8-v10-cc5ceda301f042ceb7e6db21ee65a972
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi RS5 · Audi RS5 by WillisChiejina (https://sketchfab.com/WillisChiejina)
+https://sketchfab.com/3d-models/audi-rs5-75d636ab26b1423ca61ffd0fd758fd0a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Dodge Caliber · Dodge Caliber by UE4  CG model (https://sketchfab.com/huangjinxiu155)
+https://sketchfab.com/3d-models/dodge-caliber-75b43cc40a54407794ddeadb5a85823d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Fiat 500 · Fiat 500 by Francesco Coldesina (https://sketchfab.com/topfrank2013)
+https://sketchfab.com/3d-models/fiat-500-4606659ff31142e3b8080f995514452f
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Fiat Argo · FIAT Argo by wjmatos (https://sketchfab.com/wjmatos)
+https://sketchfab.com/3d-models/fiat-argo-5fd176af97884d1eabdce909f9a854ed
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Fiat Punto GT · (FREE) 1995 Fiat Punto GT by Karol Miklas (https://sketchfab.com/karolmiklas)
+https://sketchfab.com/3d-models/free-1995-fiat-punto-gt-48db6facb4b64e99b60f36b8c01185e1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lexus LM · 2022 Lexus LM 7 Seater by Top Studios (https://sketchfab.com/TheNumber1kid)
+https://sketchfab.com/3d-models/2022-lexus-lm-7-seater-b9e15c00b66f46019319c533b83e15aa
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz 190 · Mercedes Benz 190 by lazercar (https://sketchfab.com/lazercar)
+https://sketchfab.com/3d-models/mercedes-benz-190-814e05995f544c5a89b3cb592c31b32b
+CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+
+Mercedes-Benz CLA · Mercedes Benz CLA by RADMATTER12 (https://sketchfab.com/RADMATTER12)
+https://sketchfab.com/3d-models/mercedes-benz-cla-5fb2ada60d8b488dacf16a064fbbbb16
+CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+
+Polski Fiat 125P · Polski Fiat 125p passenger car by Museum of Engineering and Technology, Krakow (https://sketchfab.com/mitkrakow)
+https://sketchfab.com/3d-models/polski-fiat-125p-passenger-car-dbb23e029fec4a42aa92ebca647ba7ed
+CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Volkswagen Tiguan · VW Tiguan 2021 by Hyap (https://sketchfab.com/source5525)
+https://sketchfab.com/3d-models/vw-tiguan-2021-0a11d748fd8f4b3f9bc879aed8d6d208
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Austin Mini · Austin Mini - Mini Cooper - 1968 by Márcio Meireles (https://sketchfab.com/marciomeireles)
+https://sketchfab.com/3d-models/austin-mini-mini-cooper-1968-34651008e7074c03ab3aa7e1795dbd00
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Corvette C7 · Chevrolet Corvette (C7) by Martin Trafas (https://sketchfab.com/Bexxie)
+https://sketchfab.com/3d-models/chevrolet-corvette-c7-2b509d1bce104224b147c81757f6f43a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Datsun 280 Z · [FREE] Datsun 280Z by Martin Trafas (https://sketchfab.com/Bexxie)
+https://sketchfab.com/3d-models/free-datsun-280z-0789ab2ece9442de94b3c41595e0ecbd
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Dodge Ram 2500 · 2020 Dodge Ram 2500 by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/2020-dodge-ram-2500-5529b7d73d64450fb151aac424ba6a88
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari Daytona SP3 · Ferrari_Daytona_SP3 by bluebrid.gaming (https://sketchfab.com/bluebrid.gaming)
+https://sketchfab.com/3d-models/ferrari-daytona-sp3-ccedbdf457c74757b7d5b39b616ed9de
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Jaguar XJ12 · 1995 Jaguar XJ12 LWB (X305) by Fishboe (https://sketchfab.com/ministephen)
+https://sketchfab.com/3d-models/1995-jaguar-xj12-lwb-x305-4b8ca4f05be24825a49fb8ac6c3af730
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+McLaren 650S · Mc Laren 650S GT3 by bukhtawer.durrani (https://sketchfab.com/bukhtawer.durrani)
+https://sketchfab.com/3d-models/mc-laren-650s-gt3-2d0dcf63909f40b0b4546726606414e7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mercedes-Benz AMG C 63 · Mercedes AMG C63 by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/mercedes-amg-c63-cb6309edb49f4709b0fafa02af17ba5a
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan Frontier · 2022 Nissan Frontier by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2022-nissan-frontier-feb34e903db74fc684705ed6fefcd231
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota GT86 · toyota gt 86 by klikker228666 (https://sketchfab.com/klikker228666)
+https://sketchfab.com/3d-models/toyota-gt-86-27aa106c5d2e4f248fdc8c351ce54554
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Austin 7 Ulster · Austin 7 Ulster by pmm (https://sketchfab.com/PoneMyintMyat)
+https://sketchfab.com/3d-models/austin-7-ulster-31fee9e857de485ba8277af333a96ad1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Buick Roadmaster · 1957 Buick Roadmaster by everhard (https://sketchfab.com/everhard)
+https://sketchfab.com/3d-models/1957-buick-roadmaster-0d9970501be04580aa016dd608253ec3
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Cadillac Series 62 · Cadillac Series 62 by Savelliy 07 (https://sketchfab.com/savelliy07)
+https://sketchfab.com/3d-models/cadillac-series-62-01dfaed5ea2d4910bf815345973d9cfd
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Fiat 508 · Polski Fiat 508 III type 108 passenger car by Museum of Engineering and Technology, Krakow (https://sketchfab.com/mitkrakow)
+https://sketchfab.com/3d-models/polski-fiat-508-iii-type-108-passenger-car-9648d92fa689414f9195ba7f2414a6a2
+CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Honda HR-V · Honda HRV by timadrianh (https://sketchfab.com/timadrianh)
+https://sketchfab.com/3d-models/honda-hrv-387f00b59ff142ec850b993e50848e28
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+W Motors Lykan HyperSport · W-motors Lykan Hypersport by 592818 (https://sketchfab.com/592818)
+https://sketchfab.com/3d-models/w-motors-lykan-hypersport-c5447202d47e410aaf6fd528dcbf6469
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Aston Martin DB5 · 1964 Aston Martin DB5 by BrodyFelch (https://sketchfab.com/BrodyFelch)
+https://sketchfab.com/3d-models/1964-aston-martin-db5-42fad153d2f04b2bb6d726b40f757df7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Koenigsegg Agera · Koenigsegg Agera by karimmm (https://sketchfab.com/karimmm)
+https://sketchfab.com/3d-models/koenigsegg-agera-b91c97899c5e410bb31332830c31dc30
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lamborghini Miura · 1966 Lamborghini Miura by the_86_guy (https://sketchfab.com/the_86_guy)
+https://sketchfab.com/3d-models/1966-lamborghini-miura-3484b0ddb0254da5bdd3c564ab3776e8
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+McLaren F1 · Mc Laren F1 by 592818 (https://sketchfab.com/592818)
+https://sketchfab.com/3d-models/mc-laren-f1-83e57425e1694d35b35462ae55f151f4
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Aston Martin V12 Speedster · Aston Martin V12 Speedster by kam (https://sketchfab.com/menhankam)
+https://sketchfab.com/3d-models/aston-martin-v12-speedster-95d32cddd17b4a6d884c4b91a3481ee5
+CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+
+Ferrari 330 · Ferrari 330 P4 by Sunny (https://sketchfab.com/soltastic)
+https://sketchfab.com/3d-models/ferrari-330-p4-0c42a3e729114e71861d124ddfb270df
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan 370Z · Nissan 370z by hasancarspro454 (https://sketchfab.com/hasancarspro454)
+https://sketchfab.com/3d-models/nissan-370z-e785f5f7b9034bc394b05d88d285aa01
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan GT-R · Nissan Gt-r by jakob.kush367 (https://sketchfab.com/jakob.kush367)
+https://sketchfab.com/3d-models/nissan-gt-r-29516e2e739c44b8a6edf2ca87d780d7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Subaru Forester · 2008 Subaru Forester 2.0XS by GT500Kicks! (https://sketchfab.com/890244234)
+https://sketchfab.com/3d-models/2008-subaru-forester-20xs-f450db68bb714258bf65c18c470b091c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Land Cruiser · Toyota Land Cruiser J200 2017 by 506609 (https://sketchfab.com/506609)
+https://sketchfab.com/3d-models/toyota-land-cruiser-j200-2017-83c6c2d57b5f4e8386100e18ca1bd9ef
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Audi TT · 3D AUDI TT 2001 by tayagrebu (https://sketchfab.com/tayagrebu)
+https://sketchfab.com/3d-models/3d-audi-tt-2001-dcc020506cc1410f8c9f55797fa85db8
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Mitsubishi L200 · MITSUBISHI L200 by Geopilot Havadan Haritalama (https://sketchfab.com/uygarkuzuoglu)
+https://sketchfab.com/3d-models/mitsubishi-l200-07d7cfcb32ee41868dbc56f535cd90be
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Toyota Corolla · Toyota corolla e70 (1980) by ditovirnantio (https://sketchfab.com/ditovirnantio)
+https://sketchfab.com/3d-models/toyota-corolla-e70-1980-c4d66d21968c41da89114e2300578bc5
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Caterham Super 7 · 1980 Caterham Super 7 by the 86 guy (https://sketchfab.com/the_86_guy)
+https://sketchfab.com/3d-models/1980-caterham-super-7-c5f0c7c1c6014eeda91b74e592183aee
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Caprice · 2010 Chevrolet Caprice by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2010-chevrolet-caprice-15d86ea3b13444229dc8a9d3ca612369
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Chevette · Chevrolet Chevette sl 76 by Laerte.Hubaleque (https://sketchfab.com/Laerte.Hubaleque)
+https://sketchfab.com/3d-models/chevrolet-chevette-sl-76-2322139894c545b6838000f08d853662
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Chevrolet Corvette · Chevrolet Corvette by bluoppVR (https://sketchfab.com/bluoppVR)
+https://sketchfab.com/3d-models/chevrolet-corvette-4b80ae338d444fe5865450dfb3b2420c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Ferrari 550 Maranello · Ferrari 550 Maranello by hidan1199 (https://sketchfab.com/hidan1199)
+https://sketchfab.com/3d-models/ferrari-550-maranello-c95c220ad3fc4bc793544b3c6071bfe3
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lancia Delta Hf Integrale · FREE Lancia Delta HF Integrale evo 2 by TARANTULA (https://sketchfab.com/begemot.988888)
+https://sketchfab.com/3d-models/free-lancia-delta-hf-integrale-evo-2-85614131e0dc4613a948472aaa935fc7
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lexus ES · 2021 Lexus ES350 F Sport by David_Holiday (https://sketchfab.com/David_Holiday)
+https://sketchfab.com/3d-models/2021-lexus-es350-f-sport-ec3a23f5653d44a68b4b2d5d6c3a582b
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Lexus LC · Lexus LC-500 by Socksthecat (https://sketchfab.com/Socksthecat)
+https://sketchfab.com/3d-models/lexus-lc-500-3f6118da005a457a9ce6d737e5d1e37d
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Nissan 180SX · Nissan 180sx by No.cccccc (https://sketchfab.com/NO.cccccc)
+https://sketchfab.com/3d-models/nissan-180sx-421f81d9ecd340708a87374b502765cd
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Opel Calibra · Opel Calibra 1990 by Luquita (https://sketchfab.com/speedmodel)
+https://sketchfab.com/3d-models/opel-calibra-1990-154f19805fbb4957b6aae8e3b23f9471
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Peugeot 205 GTi · Peugeot 205 Gti by la_freizz (https://sketchfab.com/la_freizz)
+https://sketchfab.com/3d-models/peugeot-205-gti-b52c8e5e8070463ab1485039246f527c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Porsche 911 Carrera · (FREE) Porsche 911 Carrera 4S by Karol Miklas (https://sketchfab.com/karolmiklas)
+https://sketchfab.com/3d-models/free-porsche-911-carrera-4s-d01b254483794de3819786d93e0e1ebf
+CC-BY-SA-4.0 (http://creativecommons.org/licenses/by-sa/4.0/)
+
+Subaru Impreza · Subaru Impreza by Mateusz Woliński (https://sketchfab.com/jeandiz)
+https://sketchfab.com/3d-models/subaru-impreza-7fb4298d5d8f4185b25bb2c43d7f3787
+CC-BY-NC-4.0 (http://creativecommons.org/licenses/by-nc/4.0/)
+
+Suzuki Esteem · Suzuki Esteem 1998 by Artem P (https://sketchfab.com/temp0.crazy)
+https://sketchfab.com/3d-models/suzuki-esteem-1998-d0ef65285179484191b75602d67804a1
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Suzuki Vitara · SuzukiVitara3DModel by TuMankito77 (https://sketchfab.com/TuMankito77)
+https://sketchfab.com/3d-models/suzukivitara3dmodel-6c2f647e8874401abfee51dbe6a0bee9
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Triumph TR6 · Triumph TR6 by Alexios Apokaukos (https://sketchfab.com/Alexios_Apokaukos)
+https://sketchfab.com/3d-models/triumph-tr6-69e5de3f68804fbc900557b7740b680c
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+Volvo S80 · Volvo S80 2011 by bugrunner (https://sketchfab.com/bugrunner)
+https://sketchfab.com/3d-models/volvo-s80-2011-521b7bc29c5e41e69729aa72170e05cd
+CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+
+# Attribution
+
+<!-- GENERATED by the VehiclesDB pipeline (emit.rb) — do not edit by hand.
+     Source metadata lives in pipeline/sources/*.rb; license texts are
+     pinned under data/licenses/ and the build fails if they drift. -->
+
+## Crediting VehiclesDB (required)
+
+Attribution is a CONDITION of the CC-BY 4.0 license (§3(a)) — every
+public use of this data must visibly credit VehiclesDB with a link.
+The form we request:
+
+> Vehicle data by [VehiclesDB](https://vehiclesdb.com)
+
+- **Website**: a visible, followable link — e.g. in your footer:
+  `<a href="https://vehiclesdb.com">Vehicle data by VehiclesDB</a>`
+- **App / no website**: name us in the app description or an
+  about/credits screen: "Vehicle data by VehiclesDB (vehiclesdb.com)".
+- **Papers / datasets**: cite the repo URL and the version you used.
+
+The upstream notices below are UNCONDITIONAL: they discharge the
+source registers' own license terms (OGL v3, CC-BY, dl-de/by-2-0)
+and apply to every consumer of this data, under every VehiclesDB
+license, commercial included.
+
+The VehiclesDB dataset (CC-BY 4.0) is reconciled from the following
+official sources. Each license's prescribed statement is reproduced
+verbatim as required (CC-BY 4.0 §3(a); OGL v3; and siblings).
+
+## Argentine initial car registrations (DNRPA microdata)
+
+- Source: https://datos.jus.gob.ar/dataset/inscripciones-iniciales-de-autos
+- License: [Creative Commons Attribution 4.0](https://datos.gob.ar/acerca/seccion/marco-legal)
+- Statement: Contains DNRPA vehicle registration data (Ministerio de Justicia, Argentina) from datos.jus.gob.ar, licensed under Creative Commons Attribution 4.0.
+
+## Australian registered road vehicles by make and model (BITRE Road Vehicles Australia)
+
+- Source: https://data.gov.au/data/dataset/road-vehicles-australia-january-2025
+- License: [Creative Commons Attribution 3.0 Australia](https://creativecommons.org/licenses/by/3.0/au/)
+- Statement: © Commonwealth of Australia 2025. Source: Bureau of Infrastructure and Transport Research Economics (BITRE), Road vehicles Australia, January 2025 (data.gov.au), licensed under Creative Commons Attribution 3.0 Australia (https://creativecommons.org/licenses/by/3.0/au/). VehiclesDB aggregated, normalised and reconciled these counts to its make/model records; this is not endorsed by BITRE or the Commonwealth.
+
+## Canadian fuel consumption ratings (Natural Resources Canada)
+
+- Source: https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64
+- License: [Open Government Licence – Canada](https://open.canada.ca/en/open-government-licence-canada)
+- Statement: Contains information licensed under the Open Government Licence – Canada (Natural Resources Canada fuel consumption ratings).
+
+## Strassenverkehrsamt Kanton Thurgau — Fahrzeugbestand Kanton Thurgau am 01.01.2026
+
+- Source: https://data.tg.ch/explore/dataset/djs-stv-7/
+- License: [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+- Statement: Contains data from the Strassenverkehrsamt Kanton Thurgau — "Fahrzeugbestand Kanton Thurgau am 01.01.2026" (data.tg.ch, dataset djs-stv-7; originally from the Open Data stock of the Swiss Federal Roads Office ASTRA), licensed CC BY 4.0. One canton only; aggregated, presence-only.
+
+## German new car registrations by make and model series (KBA FZ10)
+
+- Source: https://www.kba.de/DE/Statistik/Produktkatalog/produkte/Fahrzeuge/fz10/fz10_gentab.html
+- License: [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0)
+- Statement: Datenquelle: Kraftfahrt-Bundesamt (KBA), Neuzulassungen von Personenkraftwagen nach Marken und Modellreihen (FZ 10); dl-de/by-2-0. Data reconciled/normalized by VehiclesDB (changes marked per license).
+
+## German vehicle fleet and Lkw registrations by manufacturer and trade name (KBA FZ 2.2, FZ 2.8, FZ 4.8)
+
+- Source: https://www.kba.de/DE/Statistik/Produktkatalog/produkte/Fahrzeuge/fz2_b_uebersicht.html
+- License: [Datenlizenz Deutschland – Namensnennung – Version 2.0](https://www.govdata.de/dl-de/by-2-0)
+- Statement: Datenquelle: Kraftfahrt-Bundesamt (KBA), Bestand an Personenkraftwagen (FZ 2.2) und an Nutzfahrzeugen (FZ 2.8) nach Herstellern und Handelsnamen sowie Neuzulassungen von Lastkraftwagen nach Herstellern und Handelsnamen (FZ 4.8); dl-de/by-2-0. Data reconciled/normalized by VehiclesDB (changes marked per license).
+
+## Spanish vehicle registrations (DGT microdata, MATRABA)
+
+- Source: https://www.dgt.es/menusecundario/dgt-en-cifras/matraba-listados/matriculaciones-automoviles-mensual.html
+- License: [Spanish public-sector reuse terms (datos.gob.es aviso legal)](https://datos.gob.es/es/aviso-legal)
+- Statement: Contains data from the Dirección General de Tráfico (DGT) vehicle registration microdata, reused under Spain's public sector information reuse terms (Ley 37/2007; datos.gob.es).
+
+## Finnish vehicle register open data (Traficom)
+
+- Source: https://tieto.traficom.fi/en/datatraficom/open-data
+- License: [Creative Commons Attribution 4.0](https://tieto.traficom.fi/en/datatraficom/open-data)
+- Statement: Contains Traficom's open vehicle register data (Finland), licensed under Creative Commons Attribution 4.0.
+
+## Irish new private car licensing statistics (CSO table TEM20)
+
+- Source: https://data.cso.ie/table/TEM20
+- License: [Creative Commons Attribution 4.0](https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/)
+- Statement: Contains Central Statistics Office (Ireland) data (table TEM20), licensed under Creative Commons Attribution 4.0 (© Government of Ireland).
+
+## Israel Ministry of Transport — vehicle register (data.gov.il)
+
+- Source: https://data.gov.il/dataset/degem-rechev-wltp
+- License: [Facts with credit to data.gov.il, under the data.gov.il Terms of Use (רישיון שימוש; dataset license_id other-open) — not relicensed CC BY 4.0](https://data.gov.il/he/terms-of-use)
+- Statement: Israel: aggregate vehicle counts derived from the vehicle register datasets of the Ministry of Transport and Road Safety (משרד התחבורה והבטיחות בדרכים), published on data.gov.il (Israel National Digital Agency). These counts are published as facts, with credit to data.gov.il, under the data.gov.il Terms of Use (https://data.gov.il/he/terms-of-use); they are not relicensed under CC BY 4.0.
+
+## Luxembourg vehicle register operations (SNCA)
+
+- Source: https://data.public.lu/en/datasets/operations-delta-des-vehicules-au-luxembourg/
+- License: [Creative Commons Zero (CC0)](https://data.public.lu/en/datasets/operations-delta-des-vehicules-au-luxembourg/)
+- Statement: Contains public data from the Luxembourg vehicle register (SNCA, CC0).
+
+## Malaysian car registration transactions (JPJ via data.gov.my)
+
+- Source: https://data.gov.my/data-catalogue/registration_transactions_car
+- License: [Creative Commons Attribution 4.0](https://data.gov.my/data-catalogue/registration_transactions_car)
+- Statement: Contains JPJ vehicle registration data from data.gov.my (Government of Malaysia), licensed under Creative Commons Attribution 4.0.
+
+## Dutch vehicle register (RDW Open Data)
+
+- Source: https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2
+- License: [Public Domain (CC0)](https://data.overheid.nl/dataset/11441-open-data-rdw--gekentekende-voertuigen)
+- Statement: Contains public data from the Dutch vehicle register (CC0).
+
+## Statens vegvesen — Periodisk kjøretøykontroll (PKK)
+
+- Source: https://dataut.vegvesen.no/dataset/periodisk-kjoretoy-kontroll
+- License: [Creative Commons Navngivelse 4.0 Internasjonal (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.no)
+- Statement: Contains data from Statens vegvesen — Periodisk kjøretøykontroll, licensed CC BY 4.0. Licence asserted by the publisher's own catalogue record (dataut.vegvesen.no) and mirrored by data.norge.no; the GitHub distribution itself carries no LICENSE file.
+
+## New Zealand Motor Vehicle Register (Waka Kotahi NZTA open data)
+
+- Source: https://opendata-nzta.opendata.arcgis.com/datasets/NZTA::motor-vehicle-register/about
+- License: [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en)
+- Statement: Contains data from the New Zealand Motor Vehicle Register (Waka Kotahi NZ Transport Agency), licensed under Creative Commons Attribution 4.0.
+
+## Thai new vehicle registrations by brand and model (DLT)
+
+- Source: https://gdcatalog.dlt.go.th/dataset/59a045dc-3ec4-4908-b035-ba789101b7f5
+- License: [Open Data Common (Thai government open data)](https://gdcatalog.dlt.go.th/dataset/59a045dc-3ec4-4908-b035-ba789101b7f5)
+- Statement: Contains Thai Department of Land Transport first-registration statistics (gdcatalog.dlt.go.th), published as government open data ("Open Data Common").
+
+## Ukrainian vehicle registration operations (MVS/HSC open data)
+
+- Source: https://data.gov.ua/dataset/06779371-308f-42d7-895e-5a39833375f0
+- License: [Creative Commons Attribution](https://data.gov.ua/dataset/06779371-308f-42d7-895e-5a39833375f0)
+- Statement: Contains vehicle registration data from Ukraine's Ministry of Internal Affairs (data.gov.ua), licensed under Creative Commons Attribution.
+
+## UK vehicle licensing statistics (DfT/DVLA table VEH0120)
+
+- Source: https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files
+- License: [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
+- Statement: Contains public sector information licensed under the Open Government Licence v3.0 (source: Department for Transport / DVLA, table VEH0120).
+
+## US EPA/DOE fuel economy vehicle catalog (fueleconomy.gov)
+
+- Source: https://www.fueleconomy.gov/feg/download.shtml
+- License: [US Government public domain (17 USC §105)](https://www.energy.gov/web-policies)
+- Statement: Contains US EPA/DOE fuel economy data (fueleconomy.gov), a US Government work in the public domain; DOE acknowledged as requested.
+
+Modifications: VehiclesDB normalizes, reconciles, and curates the raw
+records (make/model string normalization, deduplication, taxonomy
+assignment). Counts are transformed into ranks/deciles. Errors are ours,
+not the sources'.
+
+
+three
+
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+
+lucide
+
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+
+@fontsource/inter
+
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+
+@fontsource/space-grotesk
+
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
