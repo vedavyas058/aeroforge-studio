@@ -6,6 +6,11 @@ AeroForge Pro is a browser-based 3D car design studio. Start with an original si
 
 Both links require the studio login. Use the same address each time to see your saved Garage builds.
 
+ID : studio
+password : D8306CE9607A
+
+
+
 ## Try a first build
 
 1. Open **AI Creator → Create a car → Shape first** and enter “Design a silver 1970s coupe with a long hood, flared arches and a low roof.”
