@@ -21,12 +21,17 @@ const origin = url.origin;
 export const config: VercelConfig = {
   framework: null,
   outputDirectory: "public",
+  buildCommand: "node prepare.cjs",
+  headers: [
+    { source: "/AeroForge-Models/:name([a-f0-9]{24}).:ext", headers: [
+      { key: "Cache-Control", value: "public, max-age=31536000, immutable" }
+    ] }
+  ],
   rewrites: [
-    { source: "/", destination: origin + "/" },
-    { source: "/AeroForge-Pro.html", destination: origin + "/" },
+    { source: "/AeroForge-Pro.html", destination: "/index.html" },
     {
-      source: "/AeroForge-Models/:file",
-      destination: origin + "/AeroForge-Models/:file",
+      source: "/AeroForge-Models/:file.js",
+      destination: origin + "/AeroForge-Models/:file.js",
     },
     ...["status", "design", "vehicle", "generations", "model"].map(
       (method) => ({

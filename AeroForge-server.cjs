@@ -10,6 +10,12 @@ const env = process.env,
         ? __dirname
         : path.resolve(__dirname, "../outputs")),
   );
+const publicDir = path.join(__dirname,"web","public");
+const optimized = !!env.RENDER && fs.existsSync(path.join(__dirname,"AeroForge-Pro.html.gz"));
+if (optimized) {
+  require("node:child_process").execFileSync(process.execPath,
+    [path.join(__dirname,"web","prepare.cjs")], {stdio:"inherit"});
+}
 const indexPath = path.join(__dirname, "models-online.json");
 const online = fs.existsSync(indexPath)
   ? JSON.parse(fs.readFileSync(indexPath, "utf8"))
@@ -387,6 +393,22 @@ const server = http.createServer(async (req, res) => {
       }[pathname];
       if (!handler) return send(res, 404, {});
       return send(res, 200, await handler(JSON.parse(body)));
+    }
+    if (optimized && ["GET","HEAD"].includes(req.method)) {
+      const home = pathname === "/" || pathname === "/AeroForge-Pro.html";
+      const match = /^\/AeroForge-Models\/[a-f0-9]{24}\.(glb|webp|png)$/.exec(pathname);
+      if (home || match) {
+        const file = path.join(publicDir, home ? "index.html.gz" : pathname.slice(1));
+        if (!fs.existsSync(file)) return send(res,404,{});
+        if (home) res.setHeader("Content-Encoding","gzip");
+        res.setHeader("Content-Type",home ? "text/html; charset=utf-8" :
+          match[1] === "glb" ? "model/gltf-binary" : "image/"+match[1]);
+        res.setHeader("Cache-Control",home ? "public, max-age=0, s-maxage=300, stale-while-revalidate=86400" :
+          "public, max-age=31536000, immutable");
+        res.setHeader("Content-Length",fs.statSync(file).size);
+        if (req.method==="HEAD") return res.end();
+        return fs.createReadStream(file).on("error",()=>res.destroy()).pipe(res);
+      }
     }
     const file =
       pathname === "/" || pathname === "/AeroForge-Pro.html"
