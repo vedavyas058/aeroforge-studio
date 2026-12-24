@@ -10,5 +10,11 @@
 tmp/
 node_modules/
 .vercel/
+web/public/
+web/studio/assets/
+web/studio/thumbs.json
+web/studio/packed.json
+web/outputs/AeroForge-Pro.html
+web/outputs/AeroForge-Pro.html.gz
 Thumbs.db
 .DS_Store

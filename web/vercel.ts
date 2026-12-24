@@ -21,7 +21,8 @@ const origin = url.origin;
 export const config: VercelConfig = {
   framework: null,
   outputDirectory: "public",
-  buildCommand: "node prepare.cjs",
+  buildCommand:
+    "npm ci --prefix studio && npm run build --prefix studio && node prepare.cjs",
   headers: [
     { source: "/AeroForge-Models/:name([a-f0-9]{24}).:ext", headers: [
       { key: "Cache-Control", value: "public, max-age=31536000, immutable" }

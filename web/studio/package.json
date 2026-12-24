@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "@fontsource/inter": "5.3.2",
+    "@fontsource/space-grotesk": "5.3.1",
+    "esbuild": "0.28.2",
+    "lucide": "1.94.0",
+    "playwright-core": "1.52.0",
+    "three": "0.170.0"
+  },
+  "name": "aeroforge",
+  "version": "6.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node qa.cjs && node solver-test.cjs && node verify-track.cjs",
+    "test:models": "node all-models.cjs",
+    "test:visual": "node visual-smoke.cjs",
+    "start": "node ../../AeroForge-server.cjs"
+  }
+}

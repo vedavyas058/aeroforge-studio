@@ -4,7 +4,7 @@ const zlib = require("node:zlib");
 const {createHash} = require("node:crypto");
 const out = path.join(__dirname,"public");
 const assetDir = path.join(out,"AeroForge-Models");
-const source = path.join(__dirname,"..","AeroForge-Pro.html.gz");
+const source = path.join(__dirname,"outputs","AeroForge-Pro.html.gz");
 const hash = data => createHash("sha256").update(data).digest("hex");
 function asset(bytes,ext) {
   const name = hash(bytes).slice(0,24)+"."+ext;
@@ -44,9 +44,9 @@ async function build() {
   }
   if(entries.length!==15) throw Error("Incomplete model table");
   let html=raw.toString("utf8",0,start)+"var TI="+JSON.stringify(Object.fromEntries(entries))+raw.toString("utf8",end+1);
-  const old="g=TI[w]?_z(w):B?";
+  const old="g=TI[w]?$z(w):B?await SI(B,vD):await vD(w)";
   if(!html.includes(old)) throw Error("Loader missing");
-  html=html.replace(old, "g=TI[w]?await fetch(TI[w]).then(r=>{if(!r.ok)throw Error('Car download failed: '+r.status);return r.arrayBuffer()}):B?");
+  html=html.replace(old, "g=TI[w]?w==='room'?$z(w):await fetch(TI[w]).then(r=>{if(!r.ok)throw Error('Car download failed: '+r.status);return r.arrayBuffer()}):B?await SI(B,vD):await vD(w)");
   html=html.replace(/data:image\/(webp|png);base64,([A-Za-z0-9+/=]+)/g,(_,ext,b64)=>asset(Buffer.from(b64,"base64"),ext));
   fs.writeFileSync(path.join(out,"index.html"),html);
   if(process.env.RENDER) fs.writeFileSync(path.join(out,"index.html.gz"),zlib.gzipSync(html));

@@ -4,18 +4,18 @@ services:
     name: aeroforge-studio
     runtime: node
     plan: free
-    autoDeployTrigger: "off"
-    buildCommand: node --check AeroForge-server.cjs && node --check blender.cjs
+    autoDeployTrigger: "commit"
+    buildCommand: npm ci --prefix web/studio && npm run build --prefix web/studio && node web/prepare.cjs && node --check AeroForge-server.cjs && node --check blender.cjs
     startCommand: node AeroForge-server.cjs
     healthCheckPath: /healthz
     envVars:
       - key: HOST
         value: 0.0.0.0
-      - key: AEROFORGE_PASSWORD
-        sync: false
+      - key: AEROFORGE_HOSTED
+        value: "1"
+      - key: AEROFORGE_ORIGIN
+        value: https://aeroforge-studio.vercel.app
       - key: OPENAI_API_KEY
         sync: false
       - key: OPENAI_MODEL
         value: gpt-5-mini
-      - key: AEROFORGE_HOSTED
-        value: "1"

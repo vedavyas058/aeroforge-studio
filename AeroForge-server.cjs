@@ -11,7 +11,7 @@ const env = process.env,
         : path.resolve(__dirname, "../outputs")),
   );
 const publicDir = path.join(__dirname,"web","public");
-const optimized = !!env.RENDER && fs.existsSync(path.join(__dirname,"AeroForge-Pro.html.gz"));
+const optimized = !!env.RENDER && fs.existsSync(path.join(__dirname,"web","outputs","AeroForge-Pro.html.gz"));
 if (optimized) {
   require("node:child_process").execFileSync(process.execPath,
     [path.join(__dirname,"web","prepare.cjs")], {stdio:"inherit"});
@@ -20,11 +20,16 @@ const indexPath = path.join(__dirname, "models-online.json");
 const online = fs.existsSync(indexPath)
   ? JSON.parse(fs.readFileSync(indexPath, "utf8"))
   : {};
+const collectionPath = path.join(__dirname, "web", "studio", "collection.json");
+const collection = fs.existsSync(collectionPath)
+  ? JSON.parse(fs.readFileSync(collectionPath, "utf8"))
+  : [];
+const collectionModels = new Map(collection.map((entry) => [entry.uid, entry.path]));
 async function proxyModel(uid, res) {
-  const file = online[uid];
+  const file = online[uid] || collectionModels.get(uid);
   if (
-    !/^[0-9a-f]{32}$/.test(uid) ||
-    !/^glbs\/\d{3}-\d{3}\/[0-9a-f]{32}\.glb$/.test(file) ||
+    !/^[A-Za-z0-9_-]{24,40}$/.test(uid) ||
+    !/^glbs\/\d{3}-\d{3}\/[A-Za-z0-9_-]{24,40}\.glb$/.test(file || "") ||
     !file.endsWith("/" + uid + ".glb")
   )
     return send(res, 404, {});
@@ -328,14 +333,14 @@ const server = http.createServer(async (req, res) => {
       return send(res, 200, { ok: true });
     const pathname = new URL(req.url, "http://localhost").pathname;
     // Public studio and model downloads. Keep provider credentials private.
-    const privileged = loopback(req) || Boolean(
-      env.AEROFORGE_PASSWORD &&
-      req.headers.authorization ===
-        "Basic " + Buffer.from("studio:" + env.AEROFORGE_PASSWORD).toString("base64")
-    );
+    const publicOrigin =
+      env.AEROFORGE_HOSTED === "1" &&
+      env.AEROFORGE_ORIGIN &&
+      req.headers.origin === env.AEROFORGE_ORIGIN;
+    const privileged = loopback(req);
     if (pathname === "/api/status")
-      return send(res, 200, privileged ? status(req) : {ai:false, cars:false, setup:false, blender:false});
-    if (pathname.startsWith("/api/") && pathname !== "/api/vehicle" && !privileged)
+      return send(res, 200, privileged || publicOrigin ? status(req) : {ai:false, cars:false, setup:false, blender:false});
+    if (pathname.startsWith("/api/") && pathname !== "/api/vehicle" && !privileged && !publicOrigin)
       return send(res, 403, {error:"Use local design mode in the public studio."});
     if (pathname.startsWith("/api/")) {
       const binary = ["/api/import-blend", "/api/export-blend"].includes(
@@ -356,11 +361,8 @@ const server = http.createServer(async (req, res) => {
           req.headers["sec-fetch-site"] !== "same-origin") ||
         (req.headers.origin &&
           new URL(req.headers.origin).host !== req.headers.host &&
-          !(
-            env.AEROFORGE_HOSTED === "1" &&
-            env.AEROFORGE_ORIGIN &&
-            req.headers.origin === env.AEROFORGE_ORIGIN
-          ))
+          !publicOrigin &&
+          pathname !== "/api/vehicle")
       )
         return send(res, 403, {});
       if (Date.now() - epoch > 60000) {
