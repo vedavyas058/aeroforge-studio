@@ -231,7 +231,13 @@ for (let e of Object.values(catalog)) {
   ];
 }
 export function bytes(key) {
-  return Uint8Array.from(atob(packs[key]), (ch) => ch.charCodeAt(0)).buffer;
+  const value = packs[key];
+  if (value?.startsWith("/AeroForge-Models/"))
+    return fetch(value).then((response) => {
+      if (!response.ok) throw Error("Car download failed: " + response.status);
+      return response.arrayBuffer();
+    });
+  return Uint8Array.from(atob(value), (ch) => ch.charCodeAt(0)).buffer;
 }
 export function environment() {
   let d = new RGBELoader().parse(bytes("room")),
@@ -388,7 +394,7 @@ export async function ready(key) {
     let p = (async () => {
       let entry = byId.get(key);
       let buf = packs[key]
-        ? bytes(key)
+        ? await bytes(key)
         : entry
           ? await acquire(entry, files)
           : await files(key);

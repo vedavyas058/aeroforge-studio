@@ -25,7 +25,9 @@ async function build() {
   const raw=zlib.gunzipSync(gz);
   const table=raw.indexOf("={bmw:");
   const start=table<0?-1:raw.lastIndexOf("var ",table);
-  const end=raw.indexOf("};function PH(w,A)",table);
+  // esbuild can rename the function after this object between releases. The
+  // bundled GLB values are base64 strings, so the table's first `};` closes it.
+  const end=raw.indexOf("};",table);
   const tableName=start<0||table<0?"":raw.toString("ascii",start+4,table).trim();
   if(start<0||end<0||! /^[A-Za-z_$][\w$]*$/.test(tableName)) throw Error("Unexpected studio bundle");
   const entries=[];
@@ -45,11 +47,14 @@ async function build() {
     pos=stop+2;
   }
   if(entries.length!==15) throw Error("Incomplete model table");
+  // The reveal's Porsche is in the catalog pack, but not in the original
+  // fourteen-model studio bundle. Include its verified GLB so the finale does
+  // not depend on an external model API being available.
+  const porsche=fs.readFileSync(path.join(__dirname,"studio","porsche-911-gt3-rs.glb"));
+  if(porsche.toString("ascii",0,4)!=="glTF"||porsche.readUInt32LE(8)!==porsche.length) throw Error("Invalid Porsche model");
+  entries.push(["dbc39a3eb046493fbaedba80b06ba30d",asset(porsche,"glb")]);
   let html=raw.toString("utf8",0,start)+"var "+tableName+"="+JSON.stringify(Object.fromEntries(entries))+raw.toString("utf8",end+1);
-  const loader=new RegExp("([A-Za-z_$][\\w$]*)="+tableName+"\\[w\\]\\?([A-Za-z_$][\\w$]*)\\(w\\):([A-Za-z_$][\\w$]*)\\?await ([A-Za-z_$][\\w$]*)\\(\\3,([A-Za-z_$][\\w$]*)\\):await ([A-Za-z_$][\\w$]*)\\(w\\)");
-  const match=html.match(loader);
-  if(!match) throw Error("Loader missing");
-  html=html.replace(loader,(_,target,decode,local,localLoad,localDecode,remoteLoad)=>target+"="+tableName+"[w]?w==='room'?"+decode+"(w):await fetch("+tableName+"[w]).then(r=>{if(!r.ok)throw Error('Car download failed: '+r.status);return r.arrayBuffer()}):"+local+"?await "+localLoad+"("+local+","+localDecode+"):await "+remoteLoad+"(w)");
+  if(!html.includes('"/AeroForge-Models/')) throw Error("Model assets were not externalized");
   html=html.replace(/data:image\/(webp|png);base64,([A-Za-z0-9+/=]+)/g,(_,ext,b64)=>asset(Buffer.from(b64,"base64"),ext));
   fs.writeFileSync(path.join(out,"index.html"),html);
   if(process.env.RENDER) fs.writeFileSync(path.join(out,"index.html.gz"),zlib.gzipSync(html));
