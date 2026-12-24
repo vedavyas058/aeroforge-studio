@@ -15,6 +15,7 @@
     "test": "node qa.cjs && node solver-test.cjs && node verify-track.cjs",
     "test:models": "node all-models.cjs",
     "test:visual": "node visual-smoke.cjs",
-    "start": "node ../../AeroForge-server.cjs"
+    "start": "node ../../AeroForge-server.cjs",
+    "readme:gallery": "node readme-gallery.cjs"
   }
 }

@@ -6,31 +6,46 @@ Design, customize, and inspect cars in a browser based 3D studio.
 
 The public studio has no application username or password. The Vercel site serves the interface and routes API requests to the Render service.
 
-## Screenshots
+## BMW M4 screenshots
 
-| Studio | McLaren 675LT customization |
+These screenshots document the BMW M4 Competition in the 3D studio, from paint and wheel fitting through Aero Lab and the Forge Circuit track camera.
+
+| 3D studio | Custom build |
 | --- | --- |
-| ![AeroForge Pro studio with the McLaren 675LT](web/screenshots/studio-mclaren-stock.jpg) | ![McLaren 675LT with bronze wheels and aero parts](web/screenshots/studio-mclaren-customized.jpg) |
+| ![BMW M4 Competition in the 3D studio](web/screenshots/readme-bmw-studio.jpg) | ![Red BMW body with black trim, fitted bronze mesh wheels, and aero parts](web/screenshots/readme-bmw-custom-build.jpg) |
 
-| Full body paint | Engine bay and mobile layout |
+| Engine bay | Showroom |
 | --- | --- |
-| ![Full body red paint on the McLaren](web/screenshots/studio-mclaren-red.jpg) | ![Engine bay view](web/screenshots/studio-engine-bay.jpg) |
+| ![BMW M4 engine bay and component controls](web/screenshots/readme-bmw-engine-bay.jpg) | ![BMW M4 models in the 3D showroom](web/screenshots/readme-bmw-showroom.jpg) |
 
-| Local rim photo applied to the McLaren |
-| --- |
-| ![A locally analyzed rim photo fitted to the McLaren wheels](web/screenshots/studio-local-rim-photo.jpg) |
+| Local AI Creator | Rim photo fitting |
+| --- | --- |
+| ![Local AI Creator answering a question about BMW wheel fit](web/screenshots/readme-bmw-local-assistant.jpg) | ![Uploaded rim design fitted to the BMW M4 wheels](web/screenshots/readme-bmw-photo-rim.jpg) |
+
+| Aero Lab streamlines | Aero Lab pressure view |
+| --- | --- |
+| ![BMW M4 with 3D airflow streamlines](web/screenshots/readme-bmw-aero-streamlines.jpg) | ![BMW M4 aerodynamic pressure visualization](web/screenshots/readme-bmw-aero-pressure.jpg) |
+
+| Track timing and telemetry | BMW on the 3D track |
+| --- | --- |
+| ![Forge Circuit timing, lap estimate, and speed graph](web/screenshots/readme-bmw-track-timing.jpg) | ![BMW M4 running in the 3D Forge Circuit camera](web/screenshots/readme-bmw-track-3d.jpg) |
+
+| Garage build | Mobile studio |
+| --- | --- |
+| ![Saved BMW M4 track build in the Garage](web/screenshots/readme-bmw-garage.jpg) | ![Responsive BMW studio on a mobile viewport](web/screenshots/readme-bmw-mobile.jpg) |
 
 ## Features
 
 - Browse a catalog of 364 car models. Fourteen bundled models are served with the app; other supported models load on demand through the model proxy.
 - Orbit, zoom, and inspect cars in the 3D viewer.
-- Customize body paint, wheel designs, ride height, and exterior aero parts.
-- Fit wheel designs to each detected tire radius so the front and rear rims stay centered at every viewing angle.
+- Change the BMW M4 body shell paint while preserving its glass, lights, grille, and dark trim.
+- Customize wheel designs, ride height, and exterior aero parts. Wheel overlays are measured to the tire and stay centered at every viewing angle.
 - Add a rim photo from the prompt corner. The browser analyzes it locally and fits the resulting wheel face to each wheel.
 - Open the engine bay without losing the selected body paint.
 - Use the local prompt designer for car edits and answers about the active setup. It works without an API key or cloud connection.
-- Open the responsive interface on desktop and mobile.
-- Explore the Garage, aerodynamic tools, and track estimates.
+- Inspect the engine bay and use the Aero Lab's 3D streamlines and pressure views.
+- Save builds to the Garage, compare estimates, and run the BMW on a 3D track with timing and telemetry.
+- Browse the Showroom and Garage on desktop or mobile.
 
 ## Technology
 
@@ -80,6 +95,6 @@ cd web/studio
 npm test
 ```
 
-The 364 model audit and browser smoke check are available as `npm run test:models` and `npm run test:visual`. They use the local car pack wrappers from the original source library; set `AEROFORGE_TEST_PACKS` to that `AeroForge-Models` folder before running them. The visual check also needs Chrome installed.
+The 364 model audit and browser smoke check are available as `npm run test:models` and `npm run test:visual`. They use the local car pack wrappers from the original source library; set `AEROFORGE_TEST_PACKS` to that `AeroForge-Models` folder before running them. The visual check also needs Chrome installed. Regenerate the BMW README gallery with `npm run readme:gallery` using the same model-pack environment variable.
 
 See [`web/studio/models.txt`](web/studio/models.txt), [`web/studio/attribution.md`](web/studio/attribution.md), and [`web/studio/notices.txt`](web/studio/notices.txt) for model and package attributions. Model terms vary; check the listed license before redistributing or reusing an individual asset.

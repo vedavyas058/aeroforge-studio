@@ -166,12 +166,10 @@ function build(c) {
       0.22,
     ),
     rimPhoto = c.rimImage
-      ? new T.MeshStandardMaterial({
+      ? new T.MeshBasicMaterial({
           map: new T.TextureLoader().load(c.rimImage),
           transparent: true,
           depthWrite: false,
-          metalness: 0.3,
-          roughness: 0.34,
           side: T.DoubleSide,
         })
       : null,

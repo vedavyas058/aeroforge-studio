@@ -106,7 +106,7 @@ export const specs = {
     "RWD",
     "#c6d3e3",
     0,
-    "body151",
+    "body151|^Mesheszx1Mtl$",
   ],
   "BMW X6 M": [
     "x6",
@@ -894,12 +894,10 @@ function wheelFaces(car, c, L, locations) {
   const count = [0, 5, 9, 6][c.wheel] || 0,
     fork = c.wheel == 2;
   const photo = c.rimImage
-    ? new T.MeshStandardMaterial({
+    ? new T.MeshBasicMaterial({
         map: new T.TextureLoader().load(c.rimImage),
         transparent: true,
         depthWrite: false,
-        metalness: 0.3,
-        roughness: 0.34,
         side: T.DoubleSide,
       })
     : null;
