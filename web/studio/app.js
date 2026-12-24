@@ -98,7 +98,7 @@ function save(k, v) {
   }
 }
 import { catalog, byId } from "./collection";
-const first = tuneSpec(make(["Mahindra", "Thar", "SUV"]));
+const first = tuneSpec(make(["BMW", "M5", "Sedan"]));
 const rowIndex = new Map(db.map(([b, n], i) => [b + " " + n, i]));
 const titleOf = (x) => x.brand + " " + x.name;
 const driveLabel = (x) =>
