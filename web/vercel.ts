@@ -2,7 +2,7 @@ import type { VercelConfig } from "@vercel/config/v1";
 
 // Only expose the studio, model assets and production APIs at the Vercel origin.
 const url = new URL(
-  process.env.AEROFORGE_RENDER_URL || "https://unconfigured.invalid",
+  process.env.AEROFORGE_RENDER_URL || "https://aeroforge-studio.onrender.com",
 );
 if (
   url.protocol !== "https:" ||
