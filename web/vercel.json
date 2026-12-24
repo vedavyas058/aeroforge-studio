@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "installCommand": "npm ci --prefix studio",
+  "buildCommand": "npm run build --prefix studio && node prepare.cjs",
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/AeroForge-Models/:name([a-f0-9]{24}).:ext",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/AeroForge-Pro.html",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/AeroForge-Models/:file.js",
+      "destination": "https://aeroforge-studio.onrender.com/AeroForge-Models/:file.js"
+    },
+    {
+      "source": "/api/status",
+      "destination": "https://aeroforge-studio.onrender.com/api/status"
+    },
+    {
+      "source": "/api/design",
+      "destination": "https://aeroforge-studio.onrender.com/api/design"
+    },
+    {
+      "source": "/api/vehicle",
+      "destination": "https://aeroforge-studio.onrender.com/api/vehicle"
+    },
+    {
+      "source": "/api/generations",
+      "destination": "https://aeroforge-studio.onrender.com/api/generations"
+    },
+    {
+      "source": "/api/model",
+      "destination": "https://aeroforge-studio.onrender.com/api/model"
+    },
+    {
+      "source": "/healthz",
+      "destination": "https://aeroforge-studio.onrender.com/healthz"
+    }
+  ]
+}

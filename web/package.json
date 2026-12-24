@@ -1,8 +1,5 @@
 {
   "name": "aeroforge-edge",
   "private": true,
-  "version": "6.0.0",
-  "dependencies": {
-    "@vercel/config": "0.16.5"
-  }
+  "version": "6.0.0"
 }

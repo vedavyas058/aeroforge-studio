@@ -60,9 +60,9 @@ Open [http://localhost:8080](http://localhost:8080). The local designer works wi
 
 ## Deployment
 
-The GitHub repository is connected to Vercel and Render. Vercel uses `web` as its project root, installs the pinned studio dependencies, rebuilds the standalone app from source, and runs `web/prepare.cjs`. Render runs the same build sequence in the free Node service described in `render.yaml`. Pushes to `main` deploy through the connected services.
+The GitHub repository is connected to Vercel and Render. Vercel uses `web` as its project root and `web/vercel.json` to install the pinned studio dependencies, rebuild the standalone app from source, and run `web/prepare.cjs`. Render runs the same build sequence in the free Node service described in `render.yaml`. Pushes to `main` deploy through the connected services.
 
-Vercel uses `web` as its project root. `AEROFORGE_RENDER_URL` is optional and can override the default HTTPS Render service origin. Render uses `AEROFORGE_ORIGIN` to authorize requests forwarded from the Vercel site. Keep these values in hosting settings when changing domains.
+Vercel proxies model and API requests to `https://aeroforge-studio.onrender.com`. Render uses `AEROFORGE_ORIGIN` to authorize requests forwarded from the Vercel site. Update the destinations in `web/vercel.json` if the Render service URL changes.
 
 Cloud AI is disabled unless `OPENAI_API_KEY` is set as a private Render environment variable. Never add provider keys, passwords, or other credentials to this repository. The local prompt designer remains available without a key.
 
