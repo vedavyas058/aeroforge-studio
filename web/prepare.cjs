@@ -23,11 +23,13 @@ async function build() {
     if(hash(gz)!=="c1b5186199887229442df0e9c0dd4fdfb1d007a868fd1e09aa6486d455767526") throw Error("Unexpected studio archive");
   }
   const raw=zlib.gunzipSync(gz);
-  const start=raw.indexOf("var TI={bmw:");
-  const end=raw.indexOf("};function PH(w,A)",start);
-  if(start<0||end<0) throw Error("Unexpected studio bundle");
+  const table=raw.indexOf("={bmw:");
+  const start=table<0?-1:raw.lastIndexOf("var ",table);
+  const end=raw.indexOf("};function PH(w,A)",table);
+  const tableName=start<0||table<0?"":raw.toString("ascii",start+4,table).trim();
+  if(start<0||end<0||! /^[A-Za-z_$][\w$]*$/.test(tableName)) throw Error("Unexpected studio bundle");
   const entries=[];
-  let pos=start+"var TI={".length;
+  let pos=table+2;
   while(pos<end){
     const colon=raw.indexOf(':"',pos);
     const key=raw.toString("ascii",pos,colon);
@@ -43,10 +45,11 @@ async function build() {
     pos=stop+2;
   }
   if(entries.length!==15) throw Error("Incomplete model table");
-  let html=raw.toString("utf8",0,start)+"var TI="+JSON.stringify(Object.fromEntries(entries))+raw.toString("utf8",end+1);
-  const old="g=TI[w]?$z(w):B?await SI(B,vD):await vD(w)";
-  if(!html.includes(old)) throw Error("Loader missing");
-  html=html.replace(old, "g=TI[w]?w==='room'?$z(w):await fetch(TI[w]).then(r=>{if(!r.ok)throw Error('Car download failed: '+r.status);return r.arrayBuffer()}):B?await SI(B,vD):await vD(w)");
+  let html=raw.toString("utf8",0,start)+"var "+tableName+"="+JSON.stringify(Object.fromEntries(entries))+raw.toString("utf8",end+1);
+  const loader=new RegExp("([A-Za-z_$][\\w$]*)="+tableName+"\\[w\\]\\?([A-Za-z_$][\\w$]*)\\(w\\):([A-Za-z_$][\\w$]*)\\?await ([A-Za-z_$][\\w$]*)\\(\\3,([A-Za-z_$][\\w$]*)\\):await ([A-Za-z_$][\\w$]*)\\(w\\)");
+  const match=html.match(loader);
+  if(!match) throw Error("Loader missing");
+  html=html.replace(loader,(_,target,decode,local,localLoad,localDecode,remoteLoad)=>target+"="+tableName+"[w]?w==='room'?"+decode+"(w):await fetch("+tableName+"[w]).then(r=>{if(!r.ok)throw Error('Car download failed: '+r.status);return r.arrayBuffer()}):"+local+"?await "+localLoad+"("+local+","+localDecode+"):await "+remoteLoad+"(w)");
   html=html.replace(/data:image\/(webp|png);base64,([A-Za-z0-9+/=]+)/g,(_,ext,b64)=>asset(Buffer.from(b64,"base64"),ext));
   fs.writeFileSync(path.join(out,"index.html"),html);
   if(process.env.RENDER) fs.writeFileSync(path.join(out,"index.html.gz"),zlib.gzipSync(html));
