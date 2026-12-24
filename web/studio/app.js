@@ -168,7 +168,7 @@ let panel = "custom",
   track = "Forge Circuit",
   past = [],
   future = [],
-  showPhoto = !!c.cover,
+  showPhoto = true,
   prompt = "",
   editing = true,
   result = null,
@@ -1902,7 +1902,7 @@ document.addEventListener("click", async (e) => {
       $("rims").animate([{ opacity: 0.3 }, { opacity: 1 }], { duration: 650 });
       break;
     case "3d":
-      showPhoto = !!c.cover && !showPhoto && view != "Engine";
+      showPhoto = true && !showPhoto && view != "Engine";
       setPanel("custom");
       break;
     case "overlay":
