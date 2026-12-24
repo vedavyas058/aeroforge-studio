@@ -16,14 +16,19 @@ The public studio has no application username or password. The Vercel site serve
 | --- | --- |
 | ![Full body red paint on the McLaren](web/screenshots/studio-mclaren-red.jpg) | ![Engine bay view](web/screenshots/studio-engine-bay.jpg) |
 
+| Local rim photo applied to the McLaren |
+| --- |
+| ![A locally analyzed rim photo fitted to the McLaren wheels](web/screenshots/studio-local-rim-photo.jpg) |
+
 ## Features
 
 - Browse a catalog of 364 car models. Fourteen bundled models are served with the app; other supported models load on demand through the model proxy.
 - Orbit, zoom, and inspect cars in the 3D viewer.
 - Customize body paint, wheel designs, ride height, and exterior aero parts.
+- Fit wheel designs to each detected tire radius so the front and rear rims stay centered at every viewing angle.
+- Add a rim photo from the prompt corner. The browser analyzes it locally and fits the resulting wheel face to each wheel.
 - Open the engine bay without losing the selected body paint.
-- Use the local prompt designer without an API key. If cloud design is unavailable, the studio applies the supported local prompt interpretation.
-- Use optional Cloud AI for broader prompt interpretation when an OpenAI key is configured on the backend.
+- Use the local prompt designer for car edits and answers about the active setup. It works without an API key or cloud connection.
 - Open the responsive interface on desktop and mobile.
 - Explore the Garage, aerodynamic tools, and track estimates.
 
@@ -56,7 +61,7 @@ $env:RENDER = "true"
 npm start
 ```
 
-Open [http://localhost:8080](http://localhost:8080). The local designer works without credentials. Cloud AI is optional and can incur provider charges if you configure an API key.
+Open [http://localhost:8080](http://localhost:8080). The local designer and photo analysis work without credentials.
 
 ## Deployment
 
@@ -64,7 +69,7 @@ The GitHub repository is connected to Vercel and Render. Vercel uses `web` as it
 
 Vercel proxies model and API requests to `https://aeroforge-studio.onrender.com`. Render uses `AEROFORGE_ORIGIN` to authorize requests forwarded from the Vercel site. Update the destinations in `web/vercel.json` if the Render service URL changes.
 
-Cloud AI is disabled unless `OPENAI_API_KEY` is set as a private Render environment variable. Never add provider keys, passwords, or other credentials to this repository. The local prompt designer remains available without a key.
+The AI Creator uses the local prompt designer and does not require a cloud AI connection. Never add provider keys, passwords, or other credentials to this repository.
 
 ## Tests and model assets
 

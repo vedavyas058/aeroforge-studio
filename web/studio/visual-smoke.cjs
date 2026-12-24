@@ -69,6 +69,8 @@ const server = http.createServer((req, res) => {
     await page.locator('[data-act="wheel:2"]').click();
     for (const part of ["split", "wing", "diff", "skirt", "canards", "exhaust"])
       await page.locator('[data-act="toggle:' + part + '"]').click();
+    await page.locator('[data-act="lighting"]').first().click();
+    await page.locator('[data-act="angle:Side"]').click();
     await page.waitForTimeout(650);
     await page.screenshot({
       path: path.join(screenshotDir, "studio-mclaren-customized.jpg"),
@@ -100,6 +102,52 @@ const server = http.createServer((req, res) => {
       quality: 90,
     });
 
+    await page.locator('[data-act="ai"]').first().click();
+    await page.locator("#prompt").waitFor();
+    if (await page.getByText("Connect Cloud AI", { exact: false }).count())
+      throw Error("Cloud AI controls are still visible in the creator.");
+    await page.fill("#prompt", "How do rims fit on this car?");
+    await page.locator('[data-act="generate"]').click();
+    await page.waitForFunction(() =>
+      document.querySelector(".aiReply")?.textContent.includes("measured radius"),
+    );
+    const [chooser] = await Promise.all([
+      page.waitForEvent("filechooser"),
+      page.locator('[data-act="refPart"]').click(),
+    ]);
+    const rimSvg =
+      '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><rect width="256" height="256" fill="#f8f8f8"/><circle cx="128" cy="128" r="90" fill="#16171b"/><circle cx="128" cy="128" r="72" fill="none" stroke="#c99b50" stroke-width="8"/><g stroke="#e6b966" stroke-width="10">' +
+      Array.from({ length: 10 }, (_, i) => `<path transform="rotate(${i * 36} 128 128)" d="M128 123V60"/>`).join("") +
+      '</g><circle cx="128" cy="128" r="24" fill="#c99b50"/></svg>';
+    const rimPng = await page.evaluate(async (svg) => {
+      const image = new Image();
+      image.src = "data:image/svg+xml;base64," + btoa(svg);
+      await image.decode();
+      const canvas = document.createElement("canvas");
+      canvas.width = canvas.height = 256;
+      canvas.getContext("2d").drawImage(image, 0, 0);
+      return canvas.toDataURL("image/png").split(",")[1];
+    }, rimSvg);
+    await chooser.setFiles({
+      name: "custom-alloy-rim.png",
+      mimeType: "image/png",
+      buffer: Buffer.from(rimPng, "base64"),
+    });
+    await page.waitForFunction(
+      () => document.querySelector("#refChoice")?.value === "Wheels",
+    );
+    await page.locator('[data-act="generate"]').click();
+    await page.waitForFunction(() => {
+      const saved = JSON.parse(localStorage.getItem("af2.current") || "null");
+      return saved?.rimImage?.startsWith("data:image/png;base64,");
+    });
+    await page.locator('[data-act="custom"]').click();
+    await page.waitForSelector(".rimPhotoThumb", { timeout: 15000 });
+    await page.screenshot({
+      path: path.join(screenshotDir, "studio-local-rim-photo.jpg"),
+      quality: 90,
+    });
+
     await page.setViewportSize({ width: 390, height: 844 });
     await page.waitForTimeout(350);
     await page.screenshot({
@@ -107,7 +155,7 @@ const server = http.createServer((req, res) => {
       quality: 88,
     });
     if (errors.length) throw Error(errors.join("\n"));
-    console.log("PASS 675LT model, paint persistence, engine bay, mobile viewport");
+    console.log("PASS 675LT, side view, paint, engine bay, local photo rim, mobile viewport");
     console.log("Screenshots", screenshotDir);
   } finally {
     await browser?.close();

@@ -731,6 +731,26 @@ aside {
   border-color: var(--red);
   box-shadow: 0 0 0 0.5px var(--red);
 }
+.rims:has(.rimPhotoThumb) {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.rimPhotoThumb {
+  display: grid;
+  place-items: center;
+  width: 86%;
+  aspect-ratio: 1;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #08090b;
+  border: 2px solid #777a82;
+}
+.rimPhotoThumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .toggle {
   display: flex;
   justify-content: space-between;
@@ -2259,11 +2279,35 @@ pre {
   font-size: 12px;
   margin-top: 5px;
 }
-.aiMode {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 13px;
+.promptComposer {
+  position: relative;
+}
+.promptComposer textarea {
+  padding-right: 50px;
+}
+.promptAttach {
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  padding: 6px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #f2f3f6;
+  background: #272932;
+  border: 1px solid #454650;
+}
+.promptAttach:hover {
+  color: #fff;
+  background: #3b2027;
+  border-color: var(--red);
+}
+.localNote {
+  color: #a6a8b1;
+  font-size: 11px;
 }
 .assistant textarea {
   min-height: 88px;
@@ -2333,7 +2377,6 @@ pre {
   margin: 0 0 6px;
 }
 .meshActions,
-.cloudRow,
 .meshProps {
   display: flex;
   gap: 8px;
@@ -2372,30 +2415,13 @@ pre {
   min-width: 0;
 }
 .meshGrid input,
-#meshList,
-.cloudRow select {
+#meshList {
   min-width: 0;
   max-width: 100%;
 }
-.cloudRow select {
-  width: auto;
-  flex: 1;
-}
-.cloudRow button,
 .meshActions button {
   padding: 9px;
   font-size: 12px;
-}
-#cloudToken {
-  width: 100%;
-  color: inherit;
-  background: #191a22;
-  border: 1px solid #3b3c47;
-  padding: 12px;
-  border-radius: 8px;
-}
-#cloudNote {
-  color: #ff8690;
 }
 #meshList {
   width: 100%;

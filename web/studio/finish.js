@@ -73,7 +73,21 @@ export function wheelLocations(pivot, L) {
     for (let a of side)
       if (Math.hypot(a.x - x, a.y - y) < rad * 0.82)
         outer = Math.max(outer, Math.abs(a.z));
-    if (outer > 0.082) result.push([x, y, outer + 0.0015]);
+    // Keep the measured tire radius; axle center height varies per axle and
+    // must not be used as a wheel diameter estimate.
+    if (outer > 0.082) result.push([x, y, outer + 0.0015, rad]);
+  }
+  if (result.length === 2) {
+    const radii = result.map((a) => a[3]),
+      smallest = Math.min(...radii),
+      largest = Math.max(...radii);
+    // A car's front and rear tire diameters should be close. When the scan's
+    // ground fit catches bodywork on one axle, use the smaller reliable tire
+    // envelope for both overlays so neither rim can extend past its tire.
+    if (smallest > 0 && largest / smallest > 1.2) {
+      const centerY = Math.min(...result.map((a) => a[1]));
+      result = result.map(([x, , z]) => [x, centerY, z, smallest]);
+    }
   }
   return result;
 }

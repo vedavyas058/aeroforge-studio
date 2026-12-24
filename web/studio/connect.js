@@ -5,9 +5,7 @@ import viewers from "./viewers.json";
 import { db, norm } from "./creator";
 export const networkRows = Object.keys({ ...variants, ...viewers }).sort();
 export const capabilities = {
-  ai: false,
   cars: false,
-  setup: false,
   blender: false,
 };
 if (/^https?:$/.test(location.protocol)) {
@@ -21,9 +19,8 @@ if (/^https?:$/.test(location.protocol)) {
         if (!response.ok) throw Error("Service status " + response.status);
         const data = await response.json();
         Object.assign(capabilities, {
-          ...data,
-          ai: data.ai === true,
           cars: data.cars === true,
+          blender: data.blender === true,
         });
         window.dispatchEvent(new Event("aeroforge-capabilities"));
         return;

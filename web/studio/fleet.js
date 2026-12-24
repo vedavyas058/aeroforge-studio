@@ -495,7 +495,7 @@ export function fit(src, c, mode) {
       : c.paintSlot
         ? c.paintSlot === n
         : collectionCar
-          ? src.autoPanel.has(m)
+          ? src.autoPanel.has(m) || re.test(n)
           : re.test(n) ||
             ((c.fullWrap || c.customPaint || c.stripe || c.matte) &&
               src.autoPanel.has(m));
@@ -673,8 +673,8 @@ export function fit(src, c, mode) {
     // This file contains only the shell. Add tyres beneath its open arches at measured positions.
     const L = size.x,
       axles = [
-        [-0.325, 0.092, 0.252],
-        [0.321, 0.092, 0.252],
+        [-0.325, 0.092, 0.252, 0.092],
+        [0.321, 0.092, 0.252, 0.092],
       ];
     for (let [x, y, z] of axles)
       for (let sign of [-1, 1]) {
@@ -723,28 +723,42 @@ export function fit(src, c, mode) {
     box(0, 0.069 * l, 0, 0.441 * l, 0.037 * l, 0.46 * l);
     wheelFaces(car, { ...c, wheel: c.wheel || 1 }, L, axles);
     model.userData.fittedAxles = 2;
+    model.userData.fittedWheelLocations = axles;
     h += 0.039 * c.l;
-  } else if (c.wheel) {
+  } else if (c.wheel || c.rimImage) {
     let preset = !c.meshID && !c.turn && mounts[asset(c)];
     const key = "axles" + (c.turn ?? s?.[9] ?? 0);
-    let locations = preset || (src[key] ??= wheelLocations(pivot, size.x));
+    const measured = (src[key] ??= wheelLocations(pivot, size.x));
+    let locations = preset
+      ? preset.map(([x, y, z]) => {
+          const nearest = measured.reduce(
+            (best, candidate) =>
+              !best || Math.abs(candidate[0] - x) < Math.abs(best[0] - x)
+                ? candidate
+                : best,
+            null,
+          );
+          return [x, y, z, nearest?.[3] || y * hRadius(c)];
+        })
+      : measured;
     if (modelName === "Mitsubishi L200")
       locations = [
-        [-0.354, 0.082, 0.217],
-        [0.22, 0.082, 0.217],
+        [-0.354, 0.082, 0.217, 0.082 * hRadius(c)],
+        [0.22, 0.082, 0.217, 0.082 * hRadius(c)],
       ];
     if (modelName === "Pontiac Gto")
       locations = [
-        [-0.29, 0.071, 0.206],
-        [0.262, 0.071, 0.206],
+        [-0.29, 0.071, 0.206, 0.071 * hRadius(c)],
+        [0.262, 0.071, 0.206, 0.071 * hRadius(c)],
       ];
     if (modelName === "ZAZ 968")
       locations = [
-        [-0.326, 0.078, 0.253],
-        [0.212, 0.078, 0.253],
+        [-0.326, 0.078, 0.253, 0.078 * hRadius(c)],
+        [0.212, 0.078, 0.253, 0.078 * hRadius(c)],
       ];
-    wheelFaces(car, c, size.x, locations);
+    wheelFaces(car, { ...c, wheel: c.wheel || 1 }, size.x, locations);
     model.userData.fittedAxles = locations.length;
+    model.userData.fittedWheelLocations = locations;
   }
   if (c.split) {
     let curve = new T.Shape(),
@@ -866,7 +880,7 @@ function hRadius(c) {
   return /SUV|Pickup|Van/.test(c.type) ? 0.626 : 0.736;
 }
 function wheelFaces(car, c, L, locations) {
-  if (!c.wheel || !rimOptions(c)) return;
+  if ((!c.wheel && !c.rimImage) || !rimOptions(c)) return;
   const tone = new T.MeshStandardMaterial({
       color: c.rimColor || [0, 0xd3d7dd, 0xdd9b4b, 0x818b9b][c.wheel],
       metalness: 0.87,
@@ -877,9 +891,23 @@ function wheelFaces(car, c, L, locations) {
       roughness: 0.6,
       metalness: 0.5,
     });
-  const count = [0, 5, 9, 6][c.wheel],
+  const count = [0, 5, 9, 6][c.wheel] || 0,
     fork = c.wheel == 2;
-  for (let [x, y, z] of locations)
+  const photo = c.rimImage
+    ? new T.MeshStandardMaterial({
+        map: new T.TextureLoader().load(c.rimImage),
+        transparent: true,
+        depthWrite: false,
+        metalness: 0.3,
+        roughness: 0.34,
+        side: T.DoubleSide,
+      })
+    : null;
+  if (photo) {
+    photo.map.colorSpace = T.SRGBColorSpace;
+    photo.userData.rimPhoto = true;
+  }
+  for (let [x, y, z, tireRadius] of locations)
     for (let side of [-1, 1]) {
       let g = new T.Group();
       car.add(g);
@@ -891,9 +919,9 @@ function wheelFaces(car, c, L, locations) {
       g.rotation.y = side < 0 ? Math.PI : 0;
       g.scale.setScalar(
         L *
-          y *
-          ((c.wheelSize || 100) / 100) *
-          (asset(c) == "gt40" ? 0.644 : hRadius(c)),
+          (tireRadius || y * (asset(c) == "gt40" ? 0.644 : hRadius(c))) *
+          0.76 *
+          ((c.wheelSize || 100) / 100),
       );
       function add(geo, mat, depth) {
         let a = new T.Mesh(geo, mat);
@@ -914,7 +942,11 @@ function wheelFaces(car, c, L, locations) {
         }),
         -0.084,
       );
-      for (let i = 0; i < count; i++)
+      if (photo) {
+        let face = add(new T.CircleGeometry(0.84, 64), photo, 0.052);
+        if (side < 0) face.rotation.y = Math.PI;
+      }
+      for (let i = 0; i < count && !photo; i++)
         for (let branch of fork ? [-1, 1] : [0]) {
           let a = (i * 2 * Math.PI) / count + branch * 0.079;
           let spoke = add(

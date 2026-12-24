@@ -137,7 +137,6 @@ function migrate(x) {
 }
 let picking = false,
   aiStatus = "",
-  aiMode = "Local",
   aiLast = "";
 let compose = false,
   spellingTimer,
@@ -245,6 +244,10 @@ function rim(i) {
     "M-4 1 -11 -40 -5 -41 1 -19 7 -40 12 -39 6 1Z",
   ][i];
   return `<svg viewBox="-51 -51 102 102"><defs><linearGradient id="w${i}" x2=".8" y2="1"><stop stop-color="white"/><stop offset=".29" stop-color="${hex}"/><stop offset=".61" stop-color="#25252a"/><stop offset=".93" stop-color="${hex}"/></linearGradient><radialGradient id="r${i}"><stop stop-color="#111"/><stop offset=".82" stop-color="#323338"/><stop offset="1" stop-color="#070707"/></radialGradient></defs><circle r="49" fill="url(#r${i})" stroke="#49494b"/><circle r="42" fill="#090a0b" stroke="url(#w${i})" stroke-width="4"/><circle r="36" stroke="${hex}" opacity=".6" stroke-width="1.8"/><circle r="28" stroke="#343438" stroke-width="9"/><circle r="29" stroke="black" stroke-width="3" stroke-dasharray="1 4"/>${Array.from({ length: count }, (_, j) => `<path d="${path}" transform="rotate(${(j * 360) / count})" fill="url(#w${i})" stroke="${hex}" stroke-width=".7"/>`).join("")}<circle r="10" fill="#191a1c" stroke="${hex}"/><circle r="6" stroke="${hex}" stroke-width="2" stroke-dasharray="3 4"/><circle r="3" fill="${hex}"/></svg>`;
+}
+function wheelChoices(car = c) {
+  const options = rimOptions(car) || rims;
+  return car.rimImage ? [...options, "Photo design"] : options;
 }
 const snap = () => ({ c: { ...c }, baseline: { ...baseline } });
 function remember() {
@@ -580,12 +583,30 @@ function renderPanel() {
       block(
         line(
           asset(c) ? "Wheel design" : "Wheels",
-          "<small>" + (rimOptions(c) || rims)[c.wheel] + "</small>",
+          "<small>" +
+            (c.rimImage ? "Photo design" : wheelChoices(c)[c.wheel]) +
+            "</small>",
         ) +
           '<div class="rims" id="rims">' +
-          (rimOptions(c) || rims)
+          wheelChoices(c)
             .map((x, i) =>
-              btn("wheel:" + i, rim(i), "", i == c.wheel ? "on" : "", x),
+              btn(
+                "wheel:" + i,
+                c.rimImage && i === wheelChoices(c).length - 1
+                  ? '<span class="rimPhotoThumb"><img src="' +
+                    esc(c.rimImage) +
+                    '" alt="Uploaded rim design"></span>'
+                  : rim(i),
+                "",
+                c.rimImage
+                  ? i === wheelChoices(c).length - 1
+                    ? "on"
+                    : ""
+                  : i === c.wheel
+                    ? "on"
+                    : "",
+                x,
+              ),
             )
             .join("") +
           "</div>" +
@@ -863,14 +884,16 @@ function renderPanel() {
             : c.original && c.genes
               ? shapeToggle()
               : "") +
-        '<textarea id="prompt" maxlength="900" rows="3" spellcheck="true" placeholder="' +
+        '<div class="promptComposer"><textarea id="prompt" maxlength="900" rows="3" spellcheck="true" placeholder="' +
         (editing
           ? "Try a 4.0 L V8, twin turbo, quad exhaust and a rear wing…"
           : "A long, low 1970s coupe with flared arches and a deep blue finish…") +
         '">' +
         esc(prompt) +
         "</textarea>" +
-        cloudControls() +
+        btn("refPart", "", "Plus", "promptAttach", "Add a photo") +
+        '<input type="file" id="refFile" accept="image/*" hidden></div>' +
+        '<small class="localNote">Local designer · Your prompt and reference photo stay in this browser.</small>' +
         liveTools() +
         '<div class="recipeBar">' +
         recipes[editing ? 0 : 1]
@@ -1124,76 +1147,6 @@ function choose() {
     ])}${btn("trimCompare", "Compare in 3D", "Layers", "outline")}${referenceOptions(x)}<div class="grid">${btn("showroom", "Back", "ChevronLeft", "outline")}${btn("load", "Open in studio", "Box", "primary")}</div>`,
   );
 }
-function cloudControls() {
-  return (
-    '<div class="cloudRow">' +
-    (capabilities.ai
-      ? sel("aiMode", ["Local", "Cloud AI", "Cloud + web"], aiMode)
-      : "<small>Local assistant</small>") +
-    btn(
-      "cloud",
-      capabilities.ai ? "Settings" : "Connect Cloud AI",
-      "Sparkles",
-      "outline",
-    ) +
-    "</div>" +
-    (capabilities.ai
-      ? "<small>Cloud modes send your prompt, car settings, a preview, mesh labels and any reference photo to OpenAI. Local mode keeps them here.</small>"
-      : "")
-  );
-}
-function cloudDialog() {
-  const hint = capabilities.setup
-    ? "<p>Use your OpenAI API key for this local server session. Closing the server clears the key. API usage may incur charges.</p>" +
-      (capabilities.session
-        ? ""
-        : '<label>API key<input type="password" id="cloudToken" autocomplete="off" spellcheck="false" placeholder="sk-…"></label>') +
-      '<button id="cloudSave" type="button" class="primary">' +
-      (capabilities.session ? "Disconnect session" : "Verify and connect") +
-      '</button><small role="status" id="cloudNote"></small>'
-    : capabilities.ai
-      ? "<p>The server provides the key. Choose Local at any time to keep new prompts in this browser.</p>"
-      : location.protocol === "file:"
-        ? "<p>Open Start-AeroForge.cmd and choose Garage → Connect Cloud AI. A standalone HTML file cannot use a private server key.</p>"
-        : "<p>Configure OPENAI_API_KEY on the private server and restart it. Keep the key out of the website and Git.</p>";
-  dialog(
-    "Cloud AI",
-    '<div class="fitStats"><b>' +
-      (capabilities.ai
-        ? "Key configured · " + esc(capabilities.model)
-        : "Local mode") +
-      "</b><small>OpenAI · Optional web research</small></div>" +
-      hint +
-      "<p>Cloud modes send a small image of the current car, selected reference, names of relevant meshes and your design brief. The source GLB or BLEND stays on your device. Choose Cloud + web for online research.</p>" +
-      btn("openAssistant", "Open AI Creator", "Sparkles", "outline"),
-  );
-  const button = $("cloudSave"),
-    field = $("cloudToken"),
-    note = $("cloudNote");
-  if (!button) return;
-  if (field)
-    field.onkeydown = (e) => {
-      if (e.key === "Enter") button.click();
-    };
-  button.onclick = async () => {
-    button.disabled = true;
-    note.textContent = "Checking connection…";
-    try {
-      const data = field ? { key: field.value.trim() } : { disconnect: true };
-      if (field) field.value = "";
-      Object.assign(capabilities, await request("cloud-key", data));
-      aiMode = capabilities.ai ? "Cloud AI" : "Local";
-      if (button.isConnected && modal.open) {
-        modal.close();
-        setPanel("ai");
-        toast(capabilities.ai ? "Cloud AI connected" : "Session key cleared");
-      }
-    } catch (e) {
-      note.textContent = e.message;
-      button.disabled = false;
-    }
-  };
-}
 function studioPreview() {
   const source = $("car");
   if (!source?.width || !source.height || source.hidden || !$("loading").hidden)
@@ -1374,12 +1327,6 @@ function garage() {
       "</div>" +
       btn("save", "Save current build", "Save", "outline") +
       btn("export", "Export current build", "Download", "outline") +
-      btn(
-        "cloud",
-        capabilities.ai ? "Cloud AI settings" : "Connect Cloud AI",
-        "Sparkles",
-        "outline",
-      ) +
       btn("import", "Import a JSON build", "Plus", "outline") +
       '<input type="file" id="importFile" accept=".json" hidden><p hidden id="invalid" class="tip"></p>' +
       line(
@@ -1763,6 +1710,12 @@ async function importCar(file) {
       y.genes = x.genes;
     for (let k of ["stripeColor", "rimColor"])
       if (/^#[a-f0-9]{6}$/i.test(x[k])) y[k] = x[k];
+    if (
+      typeof x.rimImage === "string" &&
+      x.rimImage.length <= 700000 &&
+      /^data:image\/png;base64,[a-z\d+/]+=*$/i.test(x.rimImage)
+    )
+      y.rimImage = x.rimImage;
     if (Number.isInteger(x.paintIndex) && x.paintIndex >= 0)
       y.paintIndex = x.paintIndex;
     if (x.panelPaint && typeof x.panelPaint === "object")
@@ -1901,13 +1854,6 @@ document.addEventListener("click", async (e) => {
     case "garageMesh":
       attach(null);
       break;
-    case "cloud":
-      cloudDialog();
-      break;
-    case "openAssistant":
-      modal.close();
-      setPanel("ai");
-      break;
     case "meshes":
       meshDialog(meshSelection);
       break;
@@ -2014,9 +1960,17 @@ document.addEventListener("click", async (e) => {
     case "paint":
       edit({ paint: k, customPaint: true });
       break;
-    case "wheel":
-      edit({ wheel: +k, rimColor: null });
+    case "wheel": {
+      const index = +k,
+        options = wheelChoices(c),
+        photoIndex = c.rimImage ? options.length - 1 : -1;
+      edit(
+        index === photoIndex
+          ? { wheel: c.wheel || 1 }
+          : { wheel: index, rimColor: null, rimImage: null },
+      );
       break;
+    }
     case "toggle":
       if (k == "miles") {
         imperial = !imperial;
@@ -2427,7 +2381,6 @@ document.addEventListener("change", (e) => {
     imageBrief.lock = true;
     renderPanel();
   }
-  if (k === "aiMode") aiMode = x.value;
   if (k == "pick") edit({ paint: x.value, customPaint: true });
   if (k === "rimColor") edit({ rimColor: x.value, wheel: c.wheel || 1 });
   if (k === "stripeColor") edit({ stripeColor: x.value, stripe: true });
@@ -2926,43 +2879,20 @@ async function onlineAction(a, k) {
   return true;
 }
 async function planBrief() {
-  let box = $("prompt"),
-    search = $("aiMode")?.value || "Local";
+  let box = $("prompt");
   if (!box || refBusy) {
     if (refBusy) toast("Finishing photo analysis…");
     return;
   }
   clearTimeout(spellingTimer);
+  const q = box.value.trim();
   if (
     !imageBrief &&
-    /^(?:help|how (?:do|can|should|to)|what (?:can|is|should|are)|suggest|recommend|explain|show me how|why)\b/i.test(
-      box.value.trim(),
+    /^(?:help|how\b|what\b|why\b|where\b|when\b|which\b|who\b|can\b|could\b|do\b|does\b|is\b|are\b|will\b|should\b|would\b|suggest\b|recommend\b|explain\b)/i.test(
+      q,
     )
   ) {
-    const q = box.value.toLowerCase(),
-      p = calc(c);
-    aiStatus = /wheel|rim|color|colour|paint/.test(q)
-      ? "Try “Red body with bronze wheels and black stripes”. For a single surface use Customize → Pick panel."
-      : /engine|power|turbo/.test(q)
-        ? description(c) +
-          " · " +
-          p.hp +
-          " hp. " +
-          (c.motor === "Electric"
-            ? "For turbos, start with a combustion swap. "
-            : "") +
-          "Try “Swap in a 4.0 L V8 with twin turbos and an intercooler”."
-        : /drag|wing|aero|speed|track|fast/.test(q)
-          ? "Your current Cd is " +
-            p.cd.toFixed(3) +
-            ". " +
-            (c.wing
-              ? "For speed, try “Remove the wing and add a flat floor”."
-              : "For cornering, try “Add a rear wing at 10 degrees and a splitter”.") +
-            " Compare both in Tracks."
-          : "Choose Tune current to keep " +
-            c.name +
-            " or Create a car for a new Project One. Pick a style below, edit the text and press Enter. Try “Matte blue, silver wheels and lower by 20 mm”.";
+    aiStatus = answerLocal(q);
     aiLast = "";
     prompt = "";
     result = null;
@@ -2970,80 +2900,25 @@ async function planBrief() {
     $("panel").scrollTop = 0;
     return;
   }
-  if (
-    (!box.value.trim() && !imageBrief) ||
-    search === "Local" ||
-    !capabilities.ai
-  ) {
-    buildBrief();
-    return;
-  }
-  const button = document.querySelector('[data-act="generate"]');
-  let prev = button.innerHTML,
-    brief = box.value,
-    current = c;
-  button.disabled = true;
-  button.textContent =
-    search === "Cloud AI" ? "Planning your edits…" : "Researching the design…";
-  try {
-    const tuning = intent(interpret(brief), editing, imageBrief);
-    let info = await request("design", {
-      prompt:
-        brief.trim() ||
-        "Apply the matching design or part from the reference photo.",
-      preview: tuning ? studioPreview() : undefined,
-      reference: imageBrief?.reference,
-      meshes:
-        tuning && c.meshID
-          ? orderParts(partIndex(scene.getGroup()), brief, meshSelection)
-          : [],
-      web: search === "Cloud + web",
-      state: {
-        type: c.type,
-        dimensions: [c.l, c.w, c.h],
-        selectedMesh: meshSelection || undefined,
-        motor: c.motor,
-        hp: c.hp,
-        drive: c.drive,
-        tyre: c.tyre,
-        paint: c.paint,
-        parts: fitted(c),
-      },
-      edit: tuning,
-      car: tuning ? titleOf(c) : "Project One",
-    });
-    if (!box.isConnected || box.value !== brief || c !== current) return;
-    if (
-      !Array.isArray(info.genes) ||
-      !info.genes.every(Number.isFinite) ||
-      info.genes.length !== 12
-    )
-      throw Error();
-    buildBrief(info);
-  } catch (e) {
-    if (box.isConnected && box.value === brief && c === current) {
-      try {
-        buildBrief();
-        aiStatus = "Cloud AI unavailable · Applied with the local designer.";
-        renderPanel();
-        $("panel").scrollTop = 0;
-        toast("Cloud AI unavailable · Local design applied");
-      } catch {
-        aiStatus =
-          (e.message || "Cloud AI unavailable.") +
-          " Your car is unchanged. Retry or choose Local.";
-        aiLast = "";
-        prompt = brief;
-        renderPanel();
-        $("panel").scrollTop = 0;
-      }
-    }
-  } finally {
-    if (button.isConnected) {
-      button.disabled = false;
-      button.innerHTML = prev;
-    }
-  }
+  buildBrief();
+}
+function answerLocal(question) {
+  const q = question.toLowerCase(), p = calc(c);
+  if (/rim|wheel|alloy|tyre|tire/.test(q))
+    return `For ${titleOf(c)}, wheel covers use each tire's measured radius, so front and rear rims stay centered and scaled together when you rotate the car. Pick a wheel style under Customize, or use + in the prompt to analyze a rim photo and apply it to all four wheels. Adjust wheel fit for fine changes.`;
+  if (/paint|color|colour|body|panel/.test(q))
+    return `Body color is applied to the detected exterior panels. Use Customize → Body paint for the full shell, or Pick panel to color one material. Wheel color is controlled separately under Wheel design. Try “Paint the full body deep blue, keep the splitter black, and use bronze rims.”`;
+  if (/engine|power|hp|horsepower|turbo|motor|speed/.test(q))
+    return `${description(c)} · ${p.hp} hp · ${p.s100?.toFixed(1) || "—"} s 0–100 km/h · ${Math.round(p.top)} km/h estimated top speed. Ask for a specific engine, output, drivetrain, or turbo setup to apply it locally.`;
+  if (/drag|wing|aero|track|corner|downforce/.test(q))
+    return `Current drag coefficient is ${p.cd.toFixed(3)}. Add a rear wing and splitter for cornering grip, or remove aero parts and request a flat floor for lower drag. Tracks can compare the resulting setup.`;
+  if (/image|photo|upload|picture|rim/.test(q))
+    return `Use the + button in the prompt corner. Images are analyzed in this browser; set the detected part label if needed, then describe the change and press Apply. A wheel photo becomes a rim face fitted to the car's tire geometry.`;
+  if (/save|export|download|garage/.test(q))
+    return `Save build stores this setup in your local Garage. Export build downloads a JSON you can import later. A photo rim is included with the saved setup.`;
+  if (/model|car|current|which/.test(q))
+    return `You're editing ${titleOf(c)}, a ${c.type.toLowerCase()} with ${c.motor} power, ${c.drive} drive, ${p.hp} hp and ${c.paint} paint. Use Tune current to keep this model while applying prompt changes.`;
+  return `I can answer questions about ${titleOf(c)} and apply local changes to paint, rims, body, engine, aero, suspension, and imported 3D parts. Current setup: ${c.motor}, ${p.hp} hp, ${c.drive}, ${c.paint}. Ask a specific question or describe the change you want, such as “make the entire body red and leave the black trim alone.”`;
 }
 function reportHTML() {
   const research = result?.research;
@@ -4507,7 +4382,6 @@ async function studioAction(a, k, el) {
       .querySelectorAll("button")
       .forEach((o) => o.classList.toggle("active", o === el));
   } else if (a == "raceAir") el.classList.toggle("active", !!trackView?.air());
-  else if (a == "neuralPart") await neuralPart();
   else if (a == "refPart") {
     $("refFile").click();
   } else if (a == "clearRef") {
@@ -4604,7 +4478,9 @@ document.addEventListener("keydown", (e) => {
 });
 function creatorTools() {
   let b = imageBrief;
-  return `<div class="between"><input type="file" id="refFile" accept="image/*" hidden>${btn("refPart", b ? "Replace image" : "Add image", "Image", "outline")}<small>Live spelling · Ctrl+Z to undo</small></div>${b ? `<div class="referenceBlock"><div class="row"><img src="${b.preview}" alt="Detected image outline"><div class="stack">${sel("refChoice", choices, b.label)}<small><i style="background:${b.color}"></i> ${b.color} · ${b.ratio.toFixed(2)}∶1</small></div>${icon("clearRef", "X", "Remove photo")}</div><small id="readout">Check the suggested part. Describe changes above. For an engine, include layout and litres.</small>${btn("neuralPart", "Scan with CLIP · Online download", "ScanEye", "text")}</div>` : "<small>Upload a part to fit it to this car, or use a body photo to guide an original shape.</small>"}`;
+  return b
+    ? `<div class="referenceBlock"><div class="row"><img src="${b.preview}" alt="Locally analyzed reference image"><div class="stack">${sel("refChoice", choices, b.label)}<small><i style="background:${b.color}"></i> ${b.color} · ${b.ratio.toFixed(2)}∶1</small></div>${icon("clearRef", "X", "Remove photo")}</div><small id="readout">Analyzed in this browser. ${b.label === "Wheels" ? "The wheel face will be fitted to each detected tire." : "Describe the part you want to use this for."}</small></div>`
+    : "<small>Use + to analyze a photo locally. Wheel images can become fitted rim designs.</small>";
 }
 function partDictionary() {
   let all = {
@@ -4657,12 +4533,6 @@ async function scanDesign(file) {
   toast("Scanning photo…");
   try {
     let b = await readPhoto(file);
-    b.original = await new Promise((ok, fail) => {
-      let r = new FileReader();
-      r.onload = () => ok(r.result);
-      r.onerror = fail;
-      r.readAsDataURL(file);
-    });
     imageBrief = b;
     editing = b.label !== "Car body" || editing;
     renderPanel();
@@ -4671,53 +4541,6 @@ async function scanDesign(file) {
     toast(e.message);
   } finally {
     refBusy = false;
-  }
-}
-async function neuralPart() {
-  let b = imageBrief,
-    p = $("readout");
-  try {
-    p.textContent = "Loading vision weights…";
-    let lib = await import(
-      "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.5.2"
-    );
-    lib.env.allowLocalModels = false;
-    lib.env.backends.onnx.wasm.numThreads = 1;
-    clipPromise ??= lib.pipeline(
-      "zero-shot-image-classification",
-      "Xenova/clip-vit-base-patch32",
-      {
-        dtype: "q8",
-        device: "wasm",
-        progress_callback: (e) => {
-          if (e.status == "progress")
-            p.textContent =
-              "Downloading " + e.file + " · " + Math.round(e.progress) + "%";
-        },
-      },
-    );
-    let classifier = await clipPromise,
-      labels = [
-        "a car rear spoiler or racing wing",
-        "an entire car body",
-        "a sample of car paint",
-        "an alloy wheel with a tyre",
-        "a car exhaust pipe",
-        "a turbocharger",
-        "a car engine",
-        "a front bumper splitter",
-        "a rear bumper diffuser",
-      ];
-    let out = await classifier(await lib.RawImage.fromURL(b.original), labels);
-    if (imageBrief !== b || !p.isConnected) return;
-    b.label = choices[labels.indexOf(out[0].label)] || b.label;
-    renderPanel();
-    $("readout").textContent =
-      "Neural suggestion · " + b.label + ". Check before fitting.";
-  } catch {
-    clipPromise = null;
-    p.textContent =
-      "Neural download unavailable. Review the local scan or select a part.";
   }
 }
 function buildBrief(research = null) {
@@ -4968,7 +4791,6 @@ function buildBrief(research = null) {
     : "Project One · " +
       x.type +
       (x.shapeOnly ? " · Shape first" : " · Full car");
-  if (research) aiStatus = "Cloud AI · " + aiStatus;
   if (change && !edits.length && b == null)
     aiStatus = "No visible change. Try naming a part or choose a style below.";
   x.brief = corrected || "Photo · " + b?.label;

@@ -6,7 +6,7 @@ const { chromium } = require("playwright-core"),
   const code = require("esbuild").buildSync({
     stdin: {
       contents:
-        'import * as T from "three";import {ready,specs,fit} from "./fleet";window.audit=async function(name){let [id,l,w,h]=specs[name],s=await ready(id);s.root.updateMatrixWorld(true);let all=new Map();s.root.traverse(o=>{if(!o.isMesh)return;if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();let b=o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld);for(let a of [].concat(o.material||[])){let v=all.get(a)||{a,b:new T.Box3()};v.b.union(b);all.set(a,v)}});let m=fit(s,{brand:name.split(" ")[0],name:name.split(" ").slice(1).join(" "),l,w,h,paint:"#ff2233",customPaint:true,wheel:2,height:0,stripe:true,split:true,skirt:true,canards:true},"");let paint=0,names=[];m.traverse(o=>{if(o.material?.color?.getHexString()==="ff2233"){paint++;names.push(o.material.name)}});let mats=[...all.values()].map(({a,b})=>{let v=b.getSize(new T.Vector3());return [a.name,a.color?.getHexString(),!!a.map,...v.toArray()]});return [paint,m.userData.fittedAxles,[...new Set(names)],[...s.autoPanel].map(x=>x.name),mats,specs[name]]};window.models=Object.keys(specs)',
+        'import * as T from "three";import {ready,specs,fit} from "./fleet";window.audit=async function(name){let [id,l,w,h]=specs[name],s=await ready(id);s.root.updateMatrixWorld(true);let all=new Map();s.root.traverse(o=>{if(!o.isMesh)return;if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();let b=o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld);for(let a of [].concat(o.material||[])){let v=all.get(a)||{a,b:new T.Box3()};v.b.union(b);all.set(a,v)}});let m=fit(s,{brand:name.split(" ")[0],name:name.split(" ").slice(1).join(" "),l,w,h,paint:"#ff2233",customPaint:true,wheel:2,height:0,stripe:true,split:true,skirt:true,canards:true},"");let paint=0,names=[];m.traverse(o=>{if(o.material?.color?.getHexString()==="ff2233"){paint++;names.push(o.material.name)}});let mats=[...all.values()].map(({a,b})=>{let v=b.getSize(new T.Vector3());return [a.name,a.color?.getHexString(),!!a.map,...v.toArray()]});return [paint,m.userData.fittedAxles,[...new Set(names)],[...s.autoPanel].map(x=>x.name),mats,specs[name],m.userData.fittedWheelLocations]};window.models=Object.keys(specs)',
       resolveDir: process.cwd(),
     },
     write: false,
@@ -49,9 +49,21 @@ const { chromium } = require("playwright-core"),
     console.log(keys.length);
     for (const [i, k] of keys.entries()) {
       try {
-        let [paint, count, painted, panels, mats, spec] = await p.evaluate((k) => window.audit(k), k);
-        if (process.argv[2]) console.log(JSON.stringify({ painted, panels, spec }).slice(0, 8000));
-        if (!paint || count != 2) console.log("CHECK", k, paint, count);
+        let [paint, count, painted, panels, mats, spec, locations] = await p.evaluate((k) => window.audit(k), k);
+        if (process.argv[2]) console.log(JSON.stringify({ painted, panels, spec, locations }).slice(0, 8000));
+        const badLocations =
+          !Array.isArray(locations) ||
+          locations.length !== 2 ||
+          locations.some(
+            (point) =>
+              point.length < 4 ||
+              !point.slice(0, 4).every(Number.isFinite) ||
+              point[3] <= 0,
+          );
+        if (!paint || count != 2 || badLocations) {
+          console.log("CHECK", k, paint, count, locations);
+          errors.push(k);
+        }
       } catch (e) {
         console.log(k, e.message.slice(0, 200));
         errors.push(k);

@@ -132,6 +132,73 @@ export async function readPhoto(file) {
   else if (/turbo|compressor/.test(name)) label = "Turbo";
   else if (/motor|engine|\bv(6|8|10|12)\b/.test(name)) label = "Engine";
   else if (/car|coupe|sedan/.test(name)) label = "Car body";
+  // Build a small, local wheel-face image. Background removal follows only
+  // border-connected pixels, so dark spokes remain even on a light backdrop.
+  const background = new Uint8Array(W * H),
+    queue = [],
+    nearBackground = (x, y) => {
+      let p = pixel(x, y);
+      return (
+        rgb[p + 3] < 100 ||
+        Math.hypot(rgb[p] - bg[0], rgb[p + 1] - bg[1], rgb[p + 2] - bg[2]) <
+          Math.max(24, threshold * 0.72)
+      );
+    };
+  for (let x = 0; x < W; x++)
+    for (let y of [0, H - 1]) {
+      let i = y * W + x;
+      if (!background[i] && nearBackground(x, y)) {
+        background[i] = 1;
+        queue.push(i);
+      }
+    }
+  for (let y = 1; y < H - 1; y++)
+    for (let x of [0, W - 1]) {
+      let i = y * W + x;
+      if (!background[i] && nearBackground(x, y)) {
+        background[i] = 1;
+        queue.push(i);
+      }
+    }
+  for (let at = 0; at < queue.length; at++) {
+    let i = queue[at], x = i % W, y = (i / W) | 0;
+    for (let [nx, ny] of [
+      [x - 1, y],
+      [x + 1, y],
+      [x, y - 1],
+      [x, y + 1],
+    ]) {
+      if (nx < 0 || nx >= W || ny < 0 || ny >= H) continue;
+      let ni = ny * W + nx;
+      if (!background[ni] && nearBackground(nx, ny)) {
+        background[ni] = 1;
+        queue.push(ni);
+      }
+    }
+  }
+  const faceCanvas = document.createElement("canvas");
+  faceCanvas.width = faceCanvas.height = 256;
+  const faceCtx = faceCanvas.getContext("2d", { willReadFrequently: true });
+  let side = Math.max(w, h) * 1.16,
+    sx = (x0 + x1) / 2 - side / 2,
+    sy = (y0 + y1) / 2 - side / 2;
+  faceCtx.drawImage(canvas, sx, sy, side, side, 0, 0, 256, 256);
+  let facePixels = faceCtx.getImageData(0, 0, 256, 256);
+  for (let y = 0; y < 256; y++)
+    for (let x = 0; x < 256; x++) {
+      let ox = Math.floor(sx + ((x + 0.5) / 256) * side),
+        oy = Math.floor(sy + ((y + 0.5) / 256) * side),
+        p = 4 * (y * 256 + x);
+      if (
+        ox < 0 ||
+        ox >= W ||
+        oy < 0 ||
+        oy >= H ||
+        background[oy * W + ox]
+      )
+        facePixels.data[p + 3] = 0;
+    }
+  faceCtx.putImageData(facePixels, 0, 0);
   ctx.strokeStyle = "#fff9";
   ctx.lineWidth = 1;
   ctx.strokeRect(x0, y0, w, h);
@@ -149,6 +216,7 @@ export async function readPhoto(file) {
     area,
     rise,
     color,
+    rimFace: faceCanvas.toDataURL("image/png"),
     outline,
     name: name.slice(0, 85),
   };
@@ -185,7 +253,7 @@ export function fromImage(c, b, s) {
     if (!/angle|degrees|°/.test(s))
       c.angle = Math.round(clamp(4 + area * 14 + gradient * 4, 2, 21));
     if (/bigger|large|wider|huge/i.test(s)) c.wingProfile.span = 1.12;
-  } else if (label === "Wheels")
+  } else if (label === "Wheels") {
     c.wheel = /gold|bronze/.test(s)
       ? 2
       : parseInt(color.slice(1, 3), 16) > parseInt(color.slice(5, 7), 16) + 25
@@ -193,6 +261,8 @@ export function fromImage(c, b, s) {
         : area > 0.74
           ? 1
           : 3;
+    c.rimImage = b.rimFace || null;
+  }
   else if (label === "Exhaust") {
     c.exhaust = true;
     c.tailpipes = ratio > 1.56 ? 4 : 2;

@@ -165,6 +165,16 @@ function build(c) {
       0.79,
       0.22,
     ),
+    rimPhoto = c.rimImage
+      ? new T.MeshStandardMaterial({
+          map: new T.TextureLoader().load(c.rimImage),
+          transparent: true,
+          depthWrite: false,
+          metalness: 0.3,
+          roughness: 0.34,
+          side: T.DoubleSide,
+        })
+      : null,
     hi = c.h > 1.6,
     ax = 1.36,
     rad = hi ? 0.396 : 0.349;
@@ -256,6 +266,19 @@ function build(c) {
             spoke.rotation.z = -k * 0.206;
           }
         }
+        if (rimPhoto) {
+          rimPhoto.map.colorSpace = T.SRGBColorSpace;
+          rimPhoto.userData.rimPhoto = true;
+          let face = mesh(
+            new T.CircleGeometry(R * 0.8, 64),
+            rimPhoto,
+            wheel,
+            0,
+            0,
+            s * 0.188,
+          );
+          if (s < 0) face.rotation.y = pi;
+        }
         cyl(rim, 0, 0, s * 0.183, 0.057, 0.033, wheel);
         cyl(black, 0, 0, s * 0.204, 0.034, 0.01, wheel);
         cyl(steel, 0, 0, s * 0.211, 0.014, 0.008, wheel);
@@ -266,7 +289,11 @@ function dispose(root) {
   let materials = new Set();
   root.traverse((o) => {
     if (!o.userData.sharedGeometry) o.geometry?.dispose();
-    if (o.material?.userData?.bayTexture) o.material.map?.dispose();
+    if (
+      o.material?.userData?.bayTexture ||
+      o.material?.userData?.rimPhoto
+    )
+      o.material.map?.dispose();
     if (o.material) materials.add(o.material);
   });
   materials.forEach((m) =>
