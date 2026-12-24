@@ -155,7 +155,8 @@ let initial = c.transient ? first : migrate(c);
 if (!initial) unavailableAtStartup = rowIndex.get(titleOf(c));
 c = initial || first;
 baseline = initial ? migrate(baseline) || c : first;
-let touring = false;
+let touring = false,
+  showroomRevealActive = false;
 let panel = "custom",
   view = "Car",
   overlay = "",
@@ -1848,6 +1849,11 @@ document.addEventListener("click", async (e) => {
   let el = e.target.closest("[data-act]");
   if (!el) return;
   let [act, k] = el.dataset.act.split(":");
+  if (
+    showroomRevealActive &&
+    !["reveal", "skipReveal"].includes(act)
+  )
+    scene.stopReveal();
   if (await onlineAction(act, k)) return;
   if (await extraAction(act, k, el)) return;
   switch (act) {
@@ -2524,6 +2530,9 @@ function sceneControls() {
       "3D model sources",
     ) +
       icon("lighting", "Sun", "Lighting & camera") +
+      (!overlay && view == "Car"
+        ? icon("reveal", "Play", "Play cinematic showroom reveal")
+        : "") +
       icon("rotate", "Rotate3d", "Auto rotate") +
       (!overlay && view == "Car"
         ? btn(
@@ -4339,8 +4348,116 @@ function engineRecommendation() {
     }</p><small>Ranked for power per tonne with cost and reliability penalties. Test the setup on your selected course.</small>${r.p.warnings.map((w) => '<p class="tip">' + w + "</p>").join("")}${btn("installTune", "Apply upgrades", "Check", "primary")}${btn("swapPrompt", "Tune with a prompt", "Sparkles", "outline")}`,
   );
 }
+function revealBeat(key) {
+  const overlayElement = $("revealOverlay"),
+    copy = $("revealCopy"),
+    outro = $("revealOutro"),
+    beats = {
+      arrival: ["AEROFORGE PRO · 3D STUDIO", "Design the drive.", "Bring a car to life, then make it yours."],
+      paint: ["01 · PAINT", "Set the finish.", "Color and light across the whole body."],
+      wheels: ["02 · WHEELS", "Dial in the fit.", "Choose a design that sits right on the car."],
+      aero: ["03 · AERO", "Shape the airflow.", "Splitters, skirts, diffusers and wings."],
+      tuning: ["04 · TUNING", "Tune the response.", "Powertrain and setup, shaped around your idea."],
+      track: ["05 · TRACK", "Run the circuit.", "Take your setup onto Forge Circuit."],
+    };
+  if (key === "finale") {
+    copy.classList.remove("on");
+    window.setTimeout(() => {
+      if (!showroomRevealActive) return;
+      copy.hidden = true;
+      outro.hidden = false;
+      requestAnimationFrame(() => outro.classList.add("on"));
+    }, 90);
+    return;
+  }
+  const beat = beats[key];
+  if (!beat) return;
+  outro.classList.remove("on");
+  outro.hidden = true;
+  copy.hidden = false;
+  copy.classList.remove("on");
+  $("revealKicker").textContent = beat[0];
+  $("revealHeading").textContent = beat[1];
+  $("revealDetail").textContent = beat[2];
+  requestAnimationFrame(() => {
+    if (overlayElement.hidden || !showroomRevealActive) return;
+    copy.classList.add("on");
+  });
+}
+async function playShowroomReveal() {
+  if (view !== "Car" || overlay || showPhoto) {
+    toast("Switch to the 3D car view to play the showroom reveal.");
+    return;
+  }
+  const porscheIndex = rowIndex.get("Porsche 911 GT3 RS");
+  if (porscheIndex == null) {
+    toast("The Porsche 911 finale is not available in this model catalog.");
+    return;
+  }
+  const revealOverlay = $("revealOverlay"),
+    shade = $("revealShade");
+  showroomRevealActive = true;
+  revealOverlay.hidden = false;
+  $("revealCopy").hidden = false;
+  $("revealOutro").hidden = true;
+  $("revealOutro").classList.remove("on");
+  $("revealCopy").classList.remove("on");
+  shade.style.opacity = "1";
+  revealBeat("arrival");
+  $("loading").textContent = "Preparing Porsche 911 GT3 RS…";
+  $("loading").hidden = false;
+  requestAnimationFrame(() => {
+    if (showroomRevealActive) shade.style.opacity = "0";
+  });
+  try {
+    const finalCar = {
+      ...vehicle(db[porscheIndex], "Sport"),
+      paint: "#c8cdd4",
+      paintIndex: null,
+      paintSlot: null,
+      panelPaint: {},
+      matte: false,
+    };
+    await scene.showroomReveal(finalCar, (beat) => {
+      $("loading").hidden = true;
+      if (beat === "finale") {
+        put(
+          "title",
+          `<div class="make">${esc(finalCar.brand)}</div><div id="model">${esc(finalCar.name)}</div><div class="spec">${esc(description(finalCar))}<i></i>${driveLabel(finalCar)}<i></i>${finalCar.type}</div>`,
+        );
+        const active = c;
+        c = finalCar;
+        stats();
+        c = active;
+      }
+      revealBeat(beat);
+    });
+  } catch (error) {
+    console.error(error);
+    toast("Could not load the Porsche 911 model for the reveal.");
+  } finally {
+    showroomRevealActive = false;
+    $("loading").hidden = true;
+    $("revealCopy").classList.remove("on");
+    $("revealOutro").classList.remove("on");
+    shade.style.opacity = "1";
+    const delay = matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 420;
+    window.setTimeout(() => {
+      revealOverlay.hidden = true;
+      $("revealCopy").hidden = false;
+      $("revealOutro").hidden = true;
+      shade.style.opacity = "0";
+      render();
+    }, delay);
+  }
+}
 async function studioAction(a, k, el) {
-  if (a == "swap") {
+  if (a === "reveal") {
+    if (showroomRevealActive) scene.stopReveal();
+    else await playShowroomReveal();
+  } else if (a === "skipReveal") {
+    scene.stopReveal();
+  } else if (a == "swap") {
     let kind = $("swapKind").value;
     engine = 0;
     edit(swap(c, kind, $("litres").value));

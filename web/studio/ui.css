@@ -1714,6 +1714,156 @@ pre {
   }
 }
 
+#revealOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  overflow: hidden;
+  pointer-events: none;
+}
+#revealShade {
+  position: absolute;
+  inset: 0;
+  background: #0b0c0f;
+  opacity: 0;
+  transition: opacity 720ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+#revealCopy {
+  position: absolute;
+  left: clamp(24px, 5.2%, 84px);
+  bottom: clamp(108px, 15%, 174px);
+  width: min(390px, 46%);
+  padding: 14px 18px 15px;
+  border-left: 2px solid var(--red);
+  background: linear-gradient(90deg, #0b0c0fe8, #0b0c0f94 72%, transparent);
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 340ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+#revealCopy.on {
+  opacity: 1;
+  transform: translateY(0);
+}
+#revealKicker {
+  display: block;
+  color: #ff6a77;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+#revealHeading {
+  margin: 10px 0 7px;
+  color: #f5f5f7;
+  font-family: Space, Inter, sans-serif;
+  font-size: clamp(26px, 3.3vw, 53px);
+  line-height: 1;
+  letter-spacing: -1.8px;
+}
+#revealDetail {
+  margin: 0;
+  color: #c7c8ce;
+  font-size: clamp(13px, 1.2vw, 17px);
+  line-height: 1.45;
+}
+#revealOutro {
+  position: absolute;
+  top: 18px;
+  right: clamp(150px, 17%, 260px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 278px;
+  padding: 15px 18px 16px;
+  border: 1px solid #ffffff25;
+  border-left: 2px solid var(--red);
+  border-radius: 9px;
+  background: #0b0c0fd9;
+  box-shadow: 0 16px 42px #0007;
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 380ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+#revealOutro.on {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f5f5f7;
+}
+.reveal-logo svg { color: var(--red); }
+.reveal-logo strong {
+  font-family: Space, Inter, sans-serif;
+  font-size: 22px;
+  font-style: italic;
+  letter-spacing: -0.8px;
+}
+.reveal-logo strong span { color: var(--red); }
+#revealCarName {
+  color: #f5f5f7;
+  font-size: 16px;
+  letter-spacing: 0.6px;
+}
+#revealOutro small {
+  color: #a0a3ae;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+#skipReveal {
+  position: absolute;
+  z-index: 3;
+  top: 18px;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border: 1px solid #ffffff35;
+  border-radius: 8px;
+  background: #101115c9;
+  color: #e7e7eb;
+  font-size: 12px;
+  cursor: pointer;
+  pointer-events: auto;
+  backdrop-filter: blur(10px);
+}
+#skipReveal:hover { border-color: var(--red); color: white; }
+#skipReveal span { color: #a0a3ae; font-size: 16px; line-height: 12px; }
+#sceneTools button[data-act="reveal"] {
+  color: #ff6977;
+  border-color: #ff35457a;
+}
+@media (max-width: 860px) {
+  #revealCopy, #revealOutro {
+    left: 5%;
+    bottom: 18%;
+    width: min(340px, 68%);
+  }
+  #revealOutro {
+    top: auto;
+    right: auto;
+    width: min(278px, 86%);
+  }
+  #revealHeading { font-size: clamp(24px, 6vw, 38px); }
+  #revealDetail { font-size: 13px; }
+  #revealOutro { min-width: 0; }
+  #skipReveal { top: 12px; left: 50%; right: auto; }
+  #sceneTools .icon[data-act="reveal"] { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #revealShade, #revealCopy, #revealOutro { transition-duration: 1ms; }
+}
+
 .pin.learn {
   background: #ed243ce8;
   box-shadow:

@@ -46,7 +46,9 @@ let scene,
   labels = [],
   onScreen,
   flowLines = [],
-  moving = false;
+  moving = false,
+  reveal = null,
+  revealPending = null;
 const v = (...x) => new T.Vector3(...x);
 function lighting() {
   let sheet = document.createElement("canvas");
@@ -409,7 +411,8 @@ function draw(t) {
   )
     return;
   dirty = false;
-  if (rotating) az += 0.0036;
+  if (reveal) advanceReveal(t);
+  else if (rotating) az += 0.0036;
   let w = canvas.clientWidth,
     h = canvas.clientHeight;
   if (
@@ -497,7 +500,192 @@ function draw(t) {
       }
     });
 }
+function finishReveal(cancelled) {
+  const r = reveal;
+  if (!r) return;
+  reveal = null;
+  if (r.finalGroup) {
+    scene.remove(r.finalGroup);
+    if (group === r.finalGroup) group = r.currentGroup;
+    dispose(r.finalGroup);
+  }
+  if (r.currentGroup && !r.currentGroup.parent) scene.add(r.currentGroup);
+  group = r.currentGroup;
+  config = r.currentConfig;
+  view = r.currentView;
+  mode = r.currentMode;
+  speed = r.currentSpeed;
+  yaw = r.currentYaw;
+  az = r.currentAz;
+  tilt = r.currentTilt;
+  zoom = r.currentZoom;
+  rotating = r.currentRotating;
+  moving = r.currentMoving;
+  group?.scale.copy(r.currentScale);
+  group?.position.copy(r.currentPosition);
+  if (sun && r.sun) {
+    sun.position.copy(r.sun.position);
+    sun.intensity = r.sun.intensity;
+    rimLight.position.copy(r.rim.position);
+    rimLight.intensity = r.rim.intensity;
+    scene.environmentIntensity = r.environmentIntensity;
+  }
+  dirty = true;
+  r.resolve(!cancelled);
+}
+function advanceReveal(now) {
+  const r = reveal;
+  if (!r) return;
+  const elapsed = Math.max(0, (now - r.started) / 1000);
+  if (elapsed >= r.finalAt && !r.showingFinale) {
+    scene.remove(r.currentGroup);
+    group = r.finalGroup;
+    config = r.finalCar;
+    scene.add(group);
+    r.showingFinale = true;
+    r.finalScale = group.scale.clone();
+    r.finalPosition = group.position.clone();
+    r.onStage("finale");
+  }
+  if (!r.showingFinale) {
+    const p = clamp(elapsed / r.finalAt, 0, 1);
+    const eased = p * p * (3 - 2 * p);
+    const revealIn = clamp(elapsed / (r.reduced ? 0.65 : 1.35), 0, 1);
+    const settle = 1 - Math.pow(1 - revealIn, 3);
+    az = r.currentAz + r.orbit * eased;
+    tilt = r.currentTilt + Math.sin(eased * pi) * 0.055;
+    zoom = r.currentZoom * (1 + Math.sin(eased * pi) * 0.055);
+    group.scale.copy(r.currentScale).multiplyScalar(0.91 + 0.09 * settle);
+    group.position.copy(r.currentPosition);
+    group.position.y -= (1 - settle) * 0.18;
+  } else {
+    const p = clamp((elapsed - r.finalAt) / (r.duration - r.finalAt), 0, 1);
+    const eased = p * p * (3 - 2 * p);
+    az = r.currentAz + r.orbit + 0.22 * eased;
+    tilt = r.currentTilt + 0.035 * Math.sin(eased * pi);
+    zoom = r.currentZoom * (1.035 - 0.035 * eased);
+    const settle = 1 - Math.pow(1 - clamp(p / 0.38, 0, 1), 3);
+    group.scale.copy(r.finalScale).multiplyScalar(0.94 + 0.06 * settle);
+    group.position.copy(r.finalPosition);
+    group.position.y -= (1 - settle) * 0.12;
+  }
+  const sweep = clamp(elapsed / (r.reduced ? 0.7 : 3.6), 0, 1);
+  const easedSweep = sweep * sweep * (3 - 2 * sweep);
+  sun.position.set(-4.2 + 8.4 * easedSweep, 6.5, 2.4);
+  rimLight.position.set(2.6 - 5.2 * easedSweep, 2.5, -4.4);
+  sun.intensity = r.sun.intensity * (0.42 + 0.72 * easedSweep);
+  rimLight.intensity = r.rim.intensity * (0.35 + 0.78 * easedSweep);
+  dirty = true;
+  if (elapsed >= r.duration) finishReveal(false);
+  else if (elapsed >= r.nextStageAt) {
+    const next = r.stages[r.stageIndex + 1];
+    if (next) {
+      r.stageIndex++;
+      r.nextStageAt = next[0];
+      r.onStage(next[1]);
+    }
+  }
+}
+
+export function showroomReveal(finalCar, onStage = () => {}) {
+  stopReveal();
+  if (!group || !config) return Promise.reject(Error("Load a 3D car first."));
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const duration = reduced ? 3 : 8.5;
+  const finalAt = reduced ? 2 : 6.35;
+  const stages = reduced
+    ? [[0.3, "paint"], [0.6, "wheels"], [0.9, "aero"], [1.2, "tuning"], [1.55, "track"]]
+    : [[1.25, "paint"], [2.35, "wheels"], [3.45, "aero"], [4.55, "tuning"], [5.55, "track"]];
+  const sourceId = asset(finalCar);
+  if (!sourceId) return Promise.reject(Error("The Porsche 911 3D model is unavailable."));
+  let pending;
+  const promise = new Promise((resolve, reject) => {
+    pending = {
+      resolve,
+      reject,
+      currentConfig: config,
+      currentView: view,
+      currentMode: mode,
+    };
+    revealPending = pending;
+    ready(sourceId)
+      .then((source) => {
+        if (revealPending !== pending) return;
+        const finalGroup = fit(source, finalCar, "");
+        revealPending = null;
+        const stageList = [[0, "arrival"], ...stages];
+        const lights = {
+          position: sun.position.clone(),
+          intensity: sun.intensity,
+        };
+        reveal = {
+          currentGroup: group,
+          currentConfig: config,
+          currentView: view,
+          currentMode: mode,
+          currentSpeed: speed,
+          currentYaw: yaw,
+          currentAz: az,
+          currentTilt: tilt,
+          currentZoom: zoom,
+          currentRotating: rotating,
+          currentMoving: moving,
+          currentScale: group.scale.clone(),
+          currentPosition: group.position.clone(),
+          finalCar,
+          finalGroup,
+          started: performance.now(),
+          duration,
+          finalAt,
+          orbit: reduced ? 0.32 : 1.05,
+          reduced,
+          sun: lights,
+          rim: { position: rimLight.position.clone(), intensity: rimLight.intensity },
+          environmentIntensity: scene.environmentIntensity,
+          stages: stageList,
+          stageIndex: 0,
+          nextStageAt: stageList[1]?.[0] ?? finalAt,
+          onStage,
+          resolve,
+          showingFinale: false,
+        };
+        rotating = false;
+        moving = true;
+        onStage("arrival");
+        dirty = true;
+      })
+      .catch((error) => {
+        if (revealPending !== pending) return;
+        revealPending = null;
+        reject(error);
+      });
+  });
+  return promise;
+}
+
+export function stopReveal() {
+  if (revealPending) {
+    const pending = revealPending;
+    revealPending = null;
+    pending.resolve(false);
+  }
+  if (reveal) finishReveal(true);
+}
+
 export function show(el, c, next, overlay, velocity, angle, reset = false) {
+  if (
+    revealPending &&
+    (c !== revealPending.currentConfig ||
+      next !== revealPending.currentView ||
+      overlay !== revealPending.currentMode ||
+      reset)
+  )
+    stopReveal();
+  if (
+    reveal &&
+    (c !== reveal.currentConfig || next !== reveal.currentView || overlay !== reveal.currentMode || reset)
+  )
+    stopReveal();
   if (!renderer) init(el);
   let entered = next == "Engine" && view !== next;
   let leaving = view === "Engine" && next !== view;
@@ -577,6 +765,7 @@ export function hide() {
   onScreen = false;
 }
 export function drag(x, y, scale = 1) {
+  stopReveal();
   rotating = false;
   flyAt = -2000;
   az -= x * 0.009;
@@ -599,6 +788,7 @@ export async function model(attribution) {
 }
 
 export function setLight(next) {
+  stopReveal();
   lightMode = next;
   if (!renderer) return;
   let [exposure, intensity, key, edge, tone, rimColor, ambient] = {
@@ -618,6 +808,7 @@ export function setLight(next) {
   dirty = true;
 }
 export function turn() {
+  stopReveal();
   rotating = !rotating;
   return rotating;
 }
@@ -627,6 +818,7 @@ export function quality(scale) {
   dirty = true;
 }
 export function camera(kind) {
+  stopReveal();
   rotating = false;
   [az, tilt, zoom] = {
     Side: [0, 0.035, 1],

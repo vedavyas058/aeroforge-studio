@@ -38,6 +38,7 @@ These screenshots document the BMW M4 Competition in the 3D studio, from paint a
 
 - Browse a catalog of 364 car models. Fourteen bundled models are served with the app; other supported models load on demand through the model proxy.
 - Orbit, zoom, and inspect cars in the 3D viewer.
+- Play a cinematic 3D showroom reveal with a camera orbit, moving studio lights, customization feature cues, and a Porsche 911 GT3 RS finale. The reveal respects reduced-motion settings and can be skipped without taking over the studio.
 - Change the BMW M4 body shell paint while preserving its glass, lights, grille, and dark trim.
 - Customize wheel designs, ride height, and exterior aero parts. Wheel overlays are measured to the tire and stay centered at every viewing angle.
 - Add a rim photo from the prompt corner. The browser analyzes it locally and fits the resulting wheel face to each wheel.
