@@ -744,6 +744,7 @@ export function show(el, c, next, overlay, velocity, angle, reset = false) {
         setup();
         dirty = true;
         loading.hidden = true;
+        window.dispatchEvent(new CustomEvent("sceneready", { detail: { asset: id } }));
       })
       .catch((e) => {
         if (ticket !== requests) return;
@@ -757,6 +758,7 @@ export function show(el, c, next, overlay, velocity, angle, reset = false) {
     build(c);
     setup();
     dirty = true;
+    window.dispatchEvent(new CustomEvent("sceneready", { detail: { asset: id } }));
   }
 }
 export function hide() {

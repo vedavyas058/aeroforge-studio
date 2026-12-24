@@ -156,7 +156,9 @@ if (!initial) unavailableAtStartup = rowIndex.get(titleOf(c));
 c = initial || first;
 baseline = initial ? migrate(baseline) || c : first;
 let touring = false,
-  showroomRevealActive = false;
+  showroomRevealActive = false,
+  showroomAutoStarted = false,
+  showroomAutoTimer = 0;
 let panel = "custom",
   view = "Car",
   overlay = "",
@@ -1849,6 +1851,11 @@ document.addEventListener("click", async (e) => {
   let el = e.target.closest("[data-act]");
   if (!el) return;
   let [act, k] = el.dataset.act.split(":");
+  if (!showroomAutoStarted) {
+    showroomAutoStarted = true;
+    window.clearTimeout(showroomAutoTimer);
+    showroomAutoTimer = 0;
+  }
   if (
     showroomRevealActive &&
     !["reveal", "skipReveal"].includes(act)
@@ -2492,6 +2499,22 @@ viewport.addEventListener(
   { passive: false },
 );
 viewport.ondblclick = () => stage(true);
+window.addEventListener("sceneready", () => {
+  if (
+    showroomAutoStarted ||
+    showroomAutoTimer ||
+    view !== "Car" ||
+    overlay ||
+    showPhoto
+  )
+    return;
+  showroomAutoTimer = window.setTimeout(() => {
+    showroomAutoTimer = 0;
+    if (showroomAutoStarted || view !== "Car" || overlay || showPhoto) return;
+    showroomAutoStarted = true;
+    void playShowroomReveal();
+  }, 500);
+});
 render(true);
 if (unavailableAtStartup != null)
   queueMicrotask(() => {
